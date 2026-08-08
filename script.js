@@ -21,6 +21,7 @@ const ALLOWED_PATHS = new Set([
 const ALLOWED_EXTERNAL = new Set([
   'https://locv2.vercel.app/',
   'https://goducate.vercel.app/',
+  'https://mbk-sigma.vercel.app/',
   // 'https://www.linkedin.com/company/cor3solutions',
   // 'https://www.facebook.com/cor3solutions',
 ]);
@@ -30,10 +31,15 @@ const ALLOWED_EXTERNAL_DOMAINS = new Set([
   'www.facebook.com',
   'facebook.com',
   'www.batangas1pmfc.com',
+  'batangas1pmfc.com',
   'www.jadesalvador.com',
+  'jadesalvador.com',
   'locv2.vercel.app',
   'goducate.vercel.app',
+  'mbk-sigma.vercel.app',   // linked from work.html — was previously blocked
   'www.privacy.gov.ph',
+  'privacy.gov.ph',
+  'formsubmit.co',
 ]);
 
 /**
@@ -45,7 +51,9 @@ function safeRedirect(rawUrl) {
   const url = rawUrl.trim();
 
   if (url.startsWith('#')) return true;                          // same-page anchor
-  if (url.toLowerCase().startsWith('mailto:')) return true;      // mailto
+  const lower = url.toLowerCase();
+  if (lower.startsWith('mailto:')) return true;                  // mailto
+  if (lower.startsWith('tel:')) return true;                     // click-to-call
 
   // Relative path (no protocol, no protocol-relative //)
   if (!url.startsWith('http') && !url.startsWith('//')) {
@@ -94,7 +102,8 @@ document.addEventListener('click', (e) => {
   if (!anchor) return;
   const href = anchor.getAttribute('href');
   if (!href) return;
-  if (href.startsWith('#') || href.toLowerCase().startsWith('mailto:')) return;
+  const lowerHref = href.toLowerCase();
+  if (href.startsWith('#') || lowerHref.startsWith('mailto:') || lowerHref.startsWith('tel:')) return;
   if (!href.startsWith('http') && !href.startsWith('//')) return;
 
   if (!safeRedirect(href)) {
@@ -141,24 +150,78 @@ document.addEventListener('DOMContentLoaded', () => {
     revealEls.forEach(el => obs.observe(el));
   }
 
-  /* ── 3. Live timezone clocks (coverage card) ──────────── */
+  /* ── 3. Live timezone clocks + now-marker (coverage card) ─ */
   const clocks = document.querySelectorAll('.tz-clock[data-tz]');
-  if (clocks.length) {
+  const bars = document.querySelectorAll('.tz-bar[data-tz]');
+
+  /** Minutes past local midnight in the given IANA timezone. */
+  function minutesInZone(tz, now) {
+    const parts = new Intl.DateTimeFormat('en-GB', {
+      timeZone: tz, hour: '2-digit', minute: '2-digit', hour12: false,
+    }).formatToParts(now);
+    const get = t => Number(parts.find(p => p.type === t)?.value);
+    const h = get('hour') % 24;
+    const m = get('minute');
+    return h * 60 + m;
+  }
+
+  if (clocks.length || bars.length) {
     const tick = () => {
       const now = new Date();
+
       clocks.forEach(el => {
         try {
           el.textContent = new Intl.DateTimeFormat('en-GB', {
             timeZone: el.dataset.tz,
             hour: '2-digit',
             minute: '2-digit',
+            hour12: false,
           }).format(now);
         } catch { /* unsupported timezone — leave placeholder */ }
+      });
+
+      bars.forEach(bar => {
+        const marker = bar.querySelector('.tz-now');
+        if (!marker) return;
+        try {
+          const pct = (minutesInZone(bar.dataset.tz, now) / 1440) * 100;
+          marker.style.left = pct.toFixed(2) + '%';
+          marker.classList.add('set');
+          const inHours = pct >= 37.5 && pct <= 70.9;
+          bar.setAttribute('title', inHours ? 'Inside your business window' : 'Outside your business window');
+        } catch { /* unsupported timezone — leave marker hidden */ }
       });
     };
     tick();
     setInterval(tick, 30000);
   }
+
+  /* ── 3b. Mark the current nav item ────────────────────── */
+  const here = window.location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.nav-links a[href]').forEach(a => {
+    const target = a.getAttribute('href').split('#')[0];
+    if (target && target === here) a.setAttribute('aria-current', 'page');
+  });
+
+  /* ── 3c. Fallback imagery for missing screenshots ─────── */
+  /* If a real screenshot 404s, swap in the matching branded
+     landscape placeholder. If that fails too, the CSS
+     .img-missing panel is the last resort. Drop a real
+     assets/work-*.jpg in and it takes over automatically.   */
+  document.querySelectorAll('img[data-fallback]').forEach(img => {
+    const onFail = () => {
+      const fallback = img.dataset.fallback;
+      if (fallback && img.dataset.fallbackUsed !== '1') {
+        img.dataset.fallbackUsed = '1';
+        img.closest('.browser-screen, .team-figure')?.classList.add('img-placeholder');
+        img.src = fallback;               // may itself fail — handled below
+        return;
+      }
+      img.closest('.browser-screen, .team-figure')?.classList.add('img-missing');
+    };
+    if (img.complete && img.naturalWidth === 0) onFail();
+    img.addEventListener('error', onFail);
+  });
 
   /* ── 4. Contact form ──────────────────────────────────── */
   const form = document.getElementById('contactForm');
@@ -210,6 +273,16 @@ document.addEventListener('DOMContentLoaded', () => {
       e.preventDefault();
       status.className = 'form-status';
       status.textContent = '';
+
+      // Honeypot: only a bot fills this. Pretend success, send nothing.
+      const trap = form.elements._honey;
+      if (trap && trap.value.trim() !== '') {
+        form.reset();
+        status.classList.add('ok');
+        status.textContent = "Message sent — we'll reply within one business day.";
+        return;
+      }
+
       if (!validate()) return;
 
       const btn = form.querySelector('[type="submit"]');

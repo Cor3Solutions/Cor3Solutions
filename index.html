@@ -2,28 +2,46 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; connect-src 'self' https://formsubmit.co;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; connect-src 'self' https://formsubmit.co; base-uri 'self'; form-action 'self' https://formsubmit.co;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Global Cor3 Solutions — Web Development, Virtual Assistance &amp; B2B Lead Generation</title>
-  <meta name="description" content="Global Cor3 Solutions is a Philippines-based team providing web development, virtual assistant services, project management, and B2B lead generation for international clients." />
+
+  <title>Global Cor3 Solutions — Web Development, Virtual Assistants &amp; Lead Generation</title>
+  <meta name="description" content="A Philippines-based team building websites, running back-office operations, managing projects, and generating B2B leads for clients in the US, UK, and Australia." />
+  <link rel="canonical" href="https://globalcor3solutions.com/" />
+
+  <!-- Icons -->
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Global Cor3 Solutions">
+  <meta property="og:title" content="Global Cor3 Solutions — Web Development, Virtual Assistants &amp; Lead Generation">
+  <meta property="og:description" content="A Philippines-based team building websites, running back-office operations, managing projects, and generating B2B leads.">
+  <meta property="og:url" content="https://globalcor3solutions.com/">
+  <meta property="og:image" content="https://globalcor3solutions.com/assets/partnership.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+<a class="skip-link" href="#main">Skip to content</a>
+
 <!-- ══ NAV ══ -->
 <nav class="site-nav">
   <div class="container">
-    <a href="index.html" class="brand">
-      <img src="logo.png" alt="" />
+    <a href="index.html" class="brand" aria-label="Global Cor3 Solutions — home">
+      <img src="logo.png" alt="" width="512" height="512" />
       <span>
         <span class="brand-global">GLOBAL</span>
         COR3 SOLUTIONS
       </span>
     </a>
     <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
     <ul class="nav-links" id="navMenu">
       <li><a href="#services">Services</a></li>
@@ -35,32 +53,34 @@
   </div>
 </nav>
 
+<main id="main">
+
 <!-- ══ HERO ══ -->
-<section id="hero">
+<section id="hero" aria-labelledby="hero-title">
   <div class="container">
     <div class="hero-grid">
       <div>
         <p class="hero-kicker reveal">Web development <b>·</b> Virtual assistance <b>·</b> Project management <b>·</b> Lead generation</p>
-        <h1 class="hero-title reveal">The operations team behind <em>growing businesses.</em></h1>
-        <p class="hero-sub reveal">Global Cor3 Solutions builds your web presence, runs your back office, and fills your pipeline — a dedicated Philippines-based team that works in your timezone and reports like they sit in your office.</p>
+        <h1 class="hero-title reveal" id="hero-title">Websites built. Back office run. <em>Pipeline filled.</em></h1>
+        <p class="hero-sub reveal">Global Cor3 Solutions gives you a dedicated Philippines-based team of developers, project managers, and assistants — working your business hours, answering to one named lead, and reporting in writing every week.</p>
         <div class="hero-actions reveal">
           <a href="#contact" class="btn btn-solid">Book a discovery call
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
           </a>
           <a href="#work" class="btn btn-line">See our work</a>
         </div>
         <div class="hero-proof reveal">
           <div class="proof-item">
-            <div class="proof-num">50+</div>
-            <div class="proof-label">Projects delivered</div>
+            <div class="proof-num">6</div>
+            <div class="proof-label">Client sites live in production</div>
           </div>
           <div class="proof-item">
-            <div class="proof-num">30+</div>
-            <div class="proof-label">Clients served</div>
+            <div class="proof-num">4</div>
+            <div class="proof-label">Service lines, one point of contact</div>
           </div>
           <div class="proof-item">
-            <div class="proof-num">24h</div>
-            <div class="proof-label">Response time</div>
+            <div class="proof-num">1 day</div>
+            <div class="proof-label">Reply time on every enquiry</div>
           </div>
         </div>
       </div>
@@ -68,7 +88,7 @@
       <!-- Signature: live coverage card -->
       <div class="coverage-card reveal" aria-label="Business-hours coverage across client timezones">
         <div class="coverage-head">
-          <h3>Coverage, your hours</h3>
+          <h2>Coverage, your hours</h2>
           <span class="coverage-status">TEAM ONLINE</span>
         </div>
         <p class="coverage-note">We schedule around your business day — not ours.</p>
@@ -78,21 +98,21 @@
             <span class="tz-city">New York · US East</span>
             <span class="tz-clock" data-tz="America/New_York">—:—</span>
           </div>
-          <div class="tz-bar"><span class="tz-fill"></span></div>
+          <div class="tz-bar" data-tz="America/New_York"><span class="tz-fill"></span><span class="tz-now"></span></div>
         </div>
         <div class="tz-row">
           <div class="tz-meta">
             <span class="tz-city">London · UK</span>
             <span class="tz-clock" data-tz="Europe/London">—:—</span>
           </div>
-          <div class="tz-bar"><span class="tz-fill"></span></div>
+          <div class="tz-bar" data-tz="Europe/London"><span class="tz-fill"></span><span class="tz-now"></span></div>
         </div>
         <div class="tz-row">
           <div class="tz-meta">
             <span class="tz-city">Sydney · AU</span>
             <span class="tz-clock" data-tz="Australia/Sydney">—:—</span>
           </div>
-          <div class="tz-bar"><span class="tz-fill"></span></div>
+          <div class="tz-bar" data-tz="Australia/Sydney"><span class="tz-fill"></span><span class="tz-now"></span></div>
         </div>
 
         <p class="coverage-foot"><span class="swatch"></span>Your 9:00–17:00 business window, staffed</p>
@@ -116,19 +136,19 @@
 </div>
 
 <!-- ══ SERVICES ══ -->
-<section id="services">
+<section id="services" aria-labelledby="services-title">
   <div class="container">
     <div class="services-head">
       <p class="eyebrow reveal">Services</p>
-      <h2 class="section-title reveal">Four things, done properly.</h2>
-      <p class="section-lede reveal">We deliberately keep our service list short. Each engagement gets a dedicated lead, a clear scope, and weekly reporting — so you always know what's shipping and when.</p>
+      <h2 class="section-title reveal" id="services-title">Four things, done properly.</h2>
+      <p class="section-lede reveal">We deliberately keep our service list short. Every engagement gets a dedicated lead, a written scope, and weekly reporting — so you always know what's shipping and when.</p>
     </div>
 
     <div class="service-row reveal">
       <span class="service-index">/01</span>
       <div class="service-main">
         <h3>Web Development</h3>
-        <p>Fast, responsive websites and web applications built to convert — from marketing sites and booking engines to e-commerce storefronts and custom dashboards. Launched, maintained, and measured.</p>
+        <p>Fast, responsive websites and web applications built to convert — marketing sites, booking engines, e-commerce storefronts, and custom dashboards. Launched, maintained, and measured.</p>
       </div>
       <div>
         <p class="includes-label">Includes</p>
@@ -145,7 +165,7 @@
       <span class="service-index">/02</span>
       <div class="service-main">
         <h3>Virtual Assistant Services</h3>
-        <p>Trained, English-fluent VAs who take the recurring work off your plate — inbox and calendar, CRM upkeep, customer support, research, and platform administration — with documented processes from day one.</p>
+        <p>Trained, English-fluent assistants who take the recurring work off your plate — inbox and calendar, CRM upkeep, customer support, research, and platform administration — with documented processes from day one.</p>
       </div>
       <div>
         <p class="includes-label">Includes</p>
@@ -179,7 +199,7 @@
       <span class="service-index">/04</span>
       <div class="service-main">
         <h3>B2B Lead Generation &amp; Outreach</h3>
-        <p>Researched prospect lists and personalised outreach campaigns that put qualified conversations on your calendar — built on your ideal customer profile, not scraped spray-and-pray lists.</p>
+        <p>Researched prospect lists and personalised outreach that put qualified conversations on your calendar — built on your ideal customer profile, not scraped spray-and-pray lists.</p>
       </div>
       <div>
         <p class="includes-label">Includes</p>
@@ -195,15 +215,15 @@
 </section>
 
 <!-- ══ WORK ══ -->
-<section id="work">
+<section id="work" aria-labelledby="work-title">
   <div class="container">
     <div class="work-head">
       <div>
         <p class="eyebrow reveal">Selected work</p>
-        <h2 class="section-title reveal">Live and in production.</h2>
+        <h2 class="section-title reveal" id="work-title">Live and in production.</h2>
       </div>
       <a href="work.html" class="btn btn-line reveal">Full portfolio
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
       </a>
     </div>
 
@@ -212,7 +232,7 @@
         <div class="work-thumb">
           <div class="work-browser">
             <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">locv2.vercel.app</span></div>
-            <div class="browser-screen"><img src="assets/work-lakeocali.jpg" alt="Screenshot of the Lake O' Cali resort website" loading="lazy" /></div>
+            <div class="browser-screen"><img src="assets/work-lakeocali.jpg" alt="Home page of the Lake O' Cali resort website" loading="lazy" width="1600" height="900" data-fallback="assets/placeholder-work-lakeocali.svg" /></div>
           </div>
         </div>
         <div class="work-body">
@@ -220,7 +240,7 @@
           <h3>Lake O' Cali</h3>
           <p>Resort website with a custom booking engine and mobile-first gallery — built to turn browsers into booked guests.</p>
           <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </span>
         </div>
       </a>
@@ -229,15 +249,15 @@
         <div class="work-thumb">
           <div class="work-browser">
             <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">goducate.vercel.app</span></div>
-            <div class="browser-screen"><img src="assets/work-goducate.jpg" alt="Screenshot of the Goducate website" loading="lazy" /></div>
+            <div class="browser-screen"><img src="assets/work-goducate.jpg" alt="Home page of the Goducate non-profit website" loading="lazy" width="1600" height="900" data-fallback="assets/placeholder-work-goducate.svg" /></div>
           </div>
         </div>
         <div class="work-body">
           <div class="work-meta"><span class="work-type">Web development · Non-profit</span><span class="work-live">● LIVE</span></div>
           <h3>Goducate</h3>
-          <p>Multi-page platform for a Singapore-based non-profit advancing education programs across Asia.</p>
+          <p>Multi-page platform for a Singapore-based non-profit advancing education programmes across Asia.</p>
           <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </span>
         </div>
       </a>
@@ -246,7 +266,7 @@
         <div class="work-thumb">
           <div class="work-browser">
             <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">batangas1pmfc.com</span></div>
-            <div class="browser-screen"><img src="assets/work-batangas.jpg" alt="Screenshot of the 1st Batangas PMFC website" loading="lazy" /></div>
+            <div class="browser-screen"><img src="assets/work-batangas.jpg" alt="Home page of the 1st Batangas PMFC website" loading="lazy" width="1600" height="900" data-fallback="assets/placeholder-work-batangas.svg" /></div>
           </div>
         </div>
         <div class="work-body">
@@ -254,7 +274,7 @@
           <h3>1st Batangas PMFC</h3>
           <p>Official website for a provincial mobile force company — institutional design with public information architecture.</p>
           <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </span>
         </div>
       </a>
@@ -263,7 +283,7 @@
         <div class="work-thumb">
           <div class="work-browser">
             <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">jadesalvador.com</span></div>
-            <div class="browser-screen"><img src="assets/work-jade.jpg" alt="Screenshot of the Jade Salvador website" loading="lazy" /></div>
+            <div class="browser-screen"><img src="assets/work-jade.jpg" alt="Home page of the Jade Salvador personal brand website" loading="lazy" width="1600" height="900" data-fallback="assets/placeholder-work-jade.svg" /></div>
           </div>
         </div>
         <div class="work-body">
@@ -271,7 +291,7 @@
           <h3>Jade Salvador</h3>
           <p>Personal brand site for a multi-hyphenate talent — portfolio, video, and enquiry flow on a custom domain.</p>
           <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
           </span>
         </div>
       </a>
@@ -280,75 +300,75 @@
 </section>
 
 <!-- ══ PROCESS ══ -->
-<section id="process">
+<section id="process" aria-labelledby="process-title">
   <div class="container">
     <p class="eyebrow reveal">How we work</p>
-    <h2 class="section-title reveal">A short path from first call to first deliverable.</h2>
+    <h2 class="section-title reveal" id="process-title">A short path from first call to first deliverable.</h2>
 
-    <div class="process-grid">
-      <div class="process-step reveal">
+    <ol class="process-grid">
+      <li class="process-step reveal">
         <div class="step-num">STEP 01</div>
         <h3>Discovery call</h3>
-        <p>A 30-minute conversation about your goals, current setup, and where you're losing time.</p>
-      </div>
-      <div class="process-step reveal">
+        <p>A 30-minute conversation about your goals, your current setup, and where you're losing time.</p>
+      </li>
+      <li class="process-step reveal">
         <div class="step-num">STEP 02</div>
         <h3>Scope &amp; proposal</h3>
         <p>A written proposal with deliverables, timeline, and pricing. No surprises after signing.</p>
-      </div>
-      <div class="process-step reveal">
+      </li>
+      <li class="process-step reveal">
         <div class="step-num">STEP 03</div>
         <h3>Onboard &amp; execute</h3>
-        <p>Your dedicated team starts within days, with documented processes and weekly check-ins.</p>
-      </div>
-      <div class="process-step reveal">
+        <p>Your team starts within days, with documented processes and a standing weekly check-in.</p>
+      </li>
+      <li class="process-step reveal">
         <div class="step-num">STEP 04</div>
         <h3>Report &amp; refine</h3>
-        <p>Clear reporting on what shipped and what's next. We adjust scope as your needs grow.</p>
-      </div>
-    </div>
+        <p>Clear reporting on what shipped and what's next. We adjust scope as your needs change.</p>
+      </li>
+    </ol>
   </div>
 </section>
 
 <!-- ══ ASSURANCE ══ -->
-<section id="why">
+<section id="why" aria-labelledby="why-title">
   <div class="container">
     <p class="eyebrow reveal">Why teams stay with us</p>
-    <h2 class="section-title reveal">Built for clients we never meet in person.</h2>
-    <p class="section-lede reveal">Working with a remote team overseas only works when communication is airtight. We've designed everything around that.</p>
+    <h2 class="section-title reveal" id="why-title">Built for clients we never meet in person.</h2>
+    <p class="section-lede reveal">Working with a remote team overseas only holds up when communication is airtight. Everything below exists for that reason.</p>
 
     <div class="why-grid">
       <figure class="team-figure reveal">
-        <img src="assets/team.jpg" alt="The Global Cor3 Solutions team" loading="lazy" />
-        <figcaption>The team behind your operations — Batangas, Philippines.</figcaption>
+        <img src="assets/partnership.jpg" alt="Two members of the Global Cor3 Solutions team shaking hands with a client after a meeting" loading="lazy" width="1600" height="766" data-fallback="assets/placeholder-generic.svg" />
+        <figcaption>In the room with a client — Batangas, Philippines.</figcaption>
       </figure>
       <div class="assure-stack">
-      <div class="assure-card reveal">
-        <p class="assure-mark">01 / ACCOUNTABILITY</p>
-        <h3>One point of contact</h3>
-        <p>Every engagement has a named lead who owns your outcomes. You never chase updates across five people.</p>
-      </div>
-      <div class="assure-card reveal">
-        <p class="assure-mark">02 / VISIBILITY</p>
-        <h3>Written weekly reports</h3>
-        <p>What was done, what's in progress, what's blocked — in your inbox every week, without asking.</p>
-      </div>
-      <div class="assure-card reveal">
-        <p class="assure-mark">03 / FLEXIBILITY</p>
-        <h3>Scale up or down</h3>
-        <p>Start with one service or one VA, and expand as trust builds. No long lock-in required to begin.</p>
-      </div>
+        <div class="assure-card reveal">
+          <p class="assure-mark">01 / ACCOUNTABILITY</p>
+          <h3>One point of contact</h3>
+          <p>Every engagement has a named lead who owns your outcomes. You never chase updates across five people.</p>
+        </div>
+        <div class="assure-card reveal">
+          <p class="assure-mark">02 / VISIBILITY</p>
+          <h3>Written weekly reports</h3>
+          <p>What was done, what's in progress, what's blocked — in your inbox every week, without asking.</p>
+        </div>
+        <div class="assure-card reveal">
+          <p class="assure-mark">03 / FLEXIBILITY</p>
+          <h3>Scale up or down</h3>
+          <p>Start with one service or one assistant and expand as trust builds. No long lock-in to begin.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ══ CONTACT ══ -->
-<section id="contact">
+<section id="contact" aria-labelledby="contact-title">
   <div class="container">
     <p class="eyebrow reveal">Contact</p>
-    <h2 class="section-title reveal">Tell us what's slowing you down.</h2>
-    <p class="section-lede reveal">Send a short message about your business and what you need help with. We'll reply within one business day with honest next steps — including whether we're the right fit.</p>
+    <h2 class="section-title reveal" id="contact-title">Tell us what's slowing you down.</h2>
+    <p class="section-lede reveal">Send a short message about your business and what you need help with. We reply within one business day with honest next steps — including whether we're the right fit.</p>
 
     <div class="contact-grid">
       <div class="reveal">
@@ -358,11 +378,15 @@
         </div>
         <div class="contact-channel">
           <p class="ch-label">Phone / WhatsApp</p>
-          <p class="ch-value">+63 995 660 5675</p>
+          <p class="ch-value"><a href="tel:+639956605675">+63 995 660 5675</a></p>
         </div>
         <div class="contact-channel">
           <p class="ch-label">Base of operations</p>
           <p class="ch-value">Philippines — serving US, UK &amp; AU clients</p>
+        </div>
+        <div class="contact-channel">
+          <p class="ch-label">Typical response</p>
+          <p class="ch-value">Within one business day</p>
         </div>
       </div>
 
@@ -392,21 +416,30 @@
           <label for="cf-message">Tell us about your business</label>
           <textarea id="cf-message" name="message" placeholder="What you do, what's eating your time, and any timeline in mind…" required></textarea>
         </div>
+        <!-- Spam trap: hidden from people, tempting to bots -->
+        <div class="honeypot" aria-hidden="true">
+          <label for="cf-company-url">Company URL</label>
+          <input id="cf-company-url" type="text" name="_honey" tabindex="-1" autocomplete="off" />
+        </div>
         <button type="submit" class="btn btn-solid w-100">Send message</button>
-        <p class="form-status" id="formStatus" role="status"></p>
+        <p class="form-note">We use your details only to reply to this enquiry. See our <a href="privacy-policy.html">privacy policy</a>.</p>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
       </form>
     </div>
   </div>
 </section>
+
+</main>
 
 <!-- ══ FOOTER ══ -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-inner">
       <span class="footer-brand">GLOBAL COR3 SOLUTIONS</span>
-      <nav class="footer-links">
+      <nav class="footer-links" aria-label="Footer">
         <a href="#services">Services</a>
         <a href="work.html">Work</a>
+        <a href="#process">Process</a>
         <a href="#contact">Contact</a>
         <a href="privacy-policy.html">Privacy policy</a>
       </nav>
@@ -414,6 +447,27 @@
     </div>
   </div>
 </footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Global Cor3 Solutions",
+  "description": "A Philippines-based team providing web development, virtual assistant services, project management, and B2B lead generation for international clients.",
+  "url": "https://globalcor3solutions.com/",
+  "email": "Cor3Solutions@gmail.com",
+  "telephone": "+63-995-660-5675",
+  "address": { "@type": "PostalAddress", "addressRegion": "Batangas", "addressCountry": "PH" },
+  "areaServed": ["US", "GB", "AU", "SG", "PH"],
+  "knowsLanguage": ["en", "fil"],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Development" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Virtual Assistant Services" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Project Management" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "B2B Lead Generation and Outreach" } }
+  ]
+}
+</script>
 
 <script src="script.js"></script>
 </body>

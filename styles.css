@@ -836,3 +836,235 @@ section { padding: 88px 0; }
   .why-grid { grid-template-columns: 1fr; }
   .team-figure { min-height: 300px; }
 }
+/* ════════════════════════════════════════════════════════════
+   REFINEMENTS — professional pass
+════════════════════════════════════════════════════════════ */
+
+/* ── Accessibility: skip link ─────────────────────────────── */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 200;
+  background: var(--cobalt);
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 12px 20px;
+  border-radius: 0 0 var(--radius) 0;
+}
+.skip-link:focus-visible {
+  left: 0;
+  text-decoration: none;
+  outline-offset: -3px;
+}
+
+/* ── Hero: three-clause headline needs tighter measure ────── */
+.hero-title {
+  font-size: clamp(2.2rem, 4.6vw, 3.25rem);
+  max-width: 15ch;
+  text-wrap: balance;
+}
+.hero-sub { max-width: 54ch; }
+.section-title { text-wrap: balance; }
+.section-lede { text-wrap: pretty; }
+
+.hero-proof { gap: 32px; }
+.proof-item { flex: 1 1 0; min-width: 118px; }
+.proof-item .proof-num {
+  font-size: 1.65rem;
+  font-variant-numeric: tabular-nums;
+}
+.proof-item .proof-label {
+  font-size: 0.76rem;
+  line-height: 1.4;
+  max-width: 17ch;
+}
+
+/* ── Coverage card: live "now" marker on each timezone ────── */
+.coverage-head h2 {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.015em;
+}
+.tz-bar { position: relative; }
+.tz-now {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--ink);
+  opacity: 0;
+  transform: translateX(-1px);
+  transition: left 0.6s ease, opacity 0.3s ease;
+}
+.tz-now.set { opacity: 0.9; }
+
+/* ── Nav: current-page state ──────────────────────────────── */
+.nav-links a[aria-current="page"] {
+  color: var(--ink);
+  background: var(--ice);
+}
+.nav-links .nav-cta[aria-current="page"] {
+  background: var(--cobalt-deep);
+  color: var(--white);
+}
+
+/* ── Work cards: graceful state when a screenshot is missing ─ */
+.browser-screen {
+  background: var(--ice);
+  min-height: 96px;
+}
+.browser-screen img { background: var(--ice); }
+
+/* ── Process: semantic list, no bullets ───────────────────── */
+.process-grid { list-style: none; }
+.process-step { list-style: none; }
+
+/* ── Contact form: honeypot + fine print ──────────────────── */
+.honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.form-note {
+  font-size: 0.76rem;
+  color: var(--slate);
+  margin-top: 14px;
+  text-align: center;
+}
+.form-note a { color: var(--cobalt); }
+
+/* ── Section rhythm: keep tinted bands from doubling up ───── */
+#why { padding-top: 88px; }
+.services-head .section-lede { margin-top: 4px; }
+
+/* ── Footer: give the nav room on wide screens ────────────── */
+.footer-links { flex: 1 1 auto; justify-content: center; }
+.site-footer .footer-brand,
+.site-footer .footer-copy { flex: 0 0 auto; }
+
+/* ── Team figure ──────────────────────────────────────────
+   NB: do not set aspect-ratio here. The figure is a stretched
+   grid item, so an aspect-ratio would derive its width from
+   its height and overflow the column onto the cards beside it.
+   Let the grid set the width; object-fit handles the crop.   */
+.team-figure { min-height: 320px; }
+.team-figure img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 34%;
+}
+
+/* ── Type polish ──────────────────────────────────────────── */
+body { text-rendering: optimizeLegibility; }
+p { text-wrap: pretty; }
+::selection { background: rgba(30, 79, 194, 0.16); }
+
+/* ── Responsive corrections ───────────────────────────────── */
+@media (max-width: 992px) {
+  .team-figure { min-height: 300px; }
+  .footer-links { justify-content: flex-start; }
+}
+
+@media (max-width: 720px) {
+  .hero-title { max-width: none; }
+  .hero-proof {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .proof-item { min-width: 0; }
+  .proof-item .proof-num { font-size: 1.35rem; }
+  .proof-item .proof-label { font-size: 0.7rem; }
+  .footer-inner { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .work-thumb { padding: 16px 18px 0; }
+  .work-body { padding: 18px 20px 22px; }
+  .coverage-card { max-width: none; padding: 22px 20px 18px; }
+}
+
+@media (max-width: 420px) {
+  .hero-proof { grid-template-columns: 1fr 1fr; }
+  .hero-proof .proof-item:last-child { grid-column: span 2; }
+}
+
+/* ── Print ────────────────────────────────────────────────── */
+@media print {
+  .site-nav, .nav-toggle, .hero-actions, .contact-form, .skip-link { display: none; }
+  body { background: #fff; color: #000; }
+  section { padding: 24px 0; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* ── Missing-image fallback (set by script.js) ────────────── */
+.browser-screen.img-missing,
+.team-figure.img-missing {
+  background:
+    linear-gradient(135deg, var(--ice), var(--white)),
+    var(--ice);
+  position: relative;
+}
+.browser-screen.img-missing img,
+.team-figure.img-missing img { visibility: hidden; }
+.browser-screen.img-missing::after,
+.team-figure.img-missing::after {
+  content: 'GLOBAL COR3 SOLUTIONS';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.22em;
+  color: var(--slate);
+  opacity: 0.45;
+}
+.team-figure.img-missing { background: var(--ice); }
+
+/* ── Fix: service "Includes" column on tablet/mobile ───────
+   The <ul> sits inside a wrapper <div>, so the original
+   `.service-includes { grid-column: 2 }` retargeted the list
+   but not its parent — leaving the wrapper in a sliver of an
+   implicit third column and wrapping text one word per line. */
+@media (max-width: 992px) {
+  .service-row { grid-template-columns: 48px minmax(0, 1fr); }
+  .service-row > div:last-of-type { grid-column: 2; padding-top: 20px; }
+  .service-includes { grid-column: auto; padding-top: 4px; }
+  .service-main p { max-width: none; }
+}
+
+/* ── Landscape screenshots + placeholder state ─────────────
+   Every work thumbnail is locked to 16:9 landscape, whatever
+   the source image's own shape. Real screenshots crop from
+   the top (where the hero lives); the generated SVG
+   placeholders are already 16:9 so they sit flush.          */
+.browser-screen {
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+.browser-screen img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top center;
+}
+
+/* Placeholder is a real image, so no text overlay and no crop. */
+.browser-screen.img-placeholder img { object-fit: fill; }
+.browser-screen.img-placeholder::after,
+.team-figure.img-placeholder::after { content: none; }
+.team-figure.img-placeholder img { object-fit: cover; }
+.work-card:hover .browser-screen.img-placeholder img { filter: none; }

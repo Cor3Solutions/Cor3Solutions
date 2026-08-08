@@ -1,804 +1,420 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data: blob:; connect-src 'self' https://formsubmit.co;">
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; connect-src 'self' https://formsubmit.co;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cor3 Solutions — Smart Solutions for Modern Businesses</title>
-    <meta name="description"
-        content="Philippines-based digital agency offering Web Development, Social Media Management, UGC Content, and Drone Shots." />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
-    <link rel="stylesheet" href="styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Cor3 Solutions — Web Development, Virtual Assistance &amp; B2B Lead Generation</title>
+  <meta name="description" content="Global Cor3 Solutions is a Philippines-based team providing web development, virtual assistant services, project management, and B2B lead generation for international clients." />
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-    <!-- ══════════════════════════════════════
-     NAVBAR
-══════════════════════════════════════ -->
-    <nav class="navbar navbar-expand-lg">
-        <div class="container">
-            <a href="#hero" class="nav-logo">
-                <img src="logo.png" alt="Cor3 Solutions Logo" />
-                <span class="nav-logo-text">COR3 SOLUTIONS</span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navMenu">
-                <ul class="navbar-nav ms-auto align-items-center gap-1">
-                    <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#process">Process</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li> 
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-
-    <!-- ══════════════════════════════════════
-     HERO
-══════════════════════════════════════ -->
- 
-<section id="hero">
-  <div class="hero-dot-bg"></div>
-  <div class="hero-grid-bg"></div>
-  <div class="hero-glow-a"></div>
-  <div class="hero-glow-b"></div>
+<!-- ══ NAV ══ -->
+<nav class="site-nav">
   <div class="container">
-    <div class="row align-items-center gy-5">
-      <div class="col-lg-7">
-        <div class="hero-content">
-          <div class="hero-eyebrow reveal">Philippines-Based Digital Agency</div>
-          <h1 class="hero-headline reveal reveal-delay-1">
-            SMART<br>
-            <span class="stroke">SOLUTIONS</span><br>
-            <span class="gradient-text">MODERN BIZ</span>
-          </h1>
-          <p class="hero-sub reveal reveal-delay-2">
-            We build brands that move — from intelligent web systems and ML solutions to social media strategies and authentic UGC content.
-          </p>
-          <div class="hero-actions reveal reveal-delay-3">
-            <a href="#portfolio" class="btn-primary-c">View Our Work <i class="bi bi-arrow-right"></i></a>
-            <a href="#contact" class="btn-ghost-c">Let's Talk</a>
+    <a href="index.html" class="brand">
+      <img src="logo.png" alt="" />
+      <span>
+        <span class="brand-global">GLOBAL</span>
+        COR3 SOLUTIONS
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="nav-links" id="navMenu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav-cta">Book a discovery call</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <p class="hero-kicker reveal">Web development <b>·</b> Virtual assistance <b>·</b> Project management <b>·</b> Lead generation</p>
+        <h1 class="hero-title reveal">The operations team behind <em>growing businesses.</em></h1>
+        <p class="hero-sub reveal">Global Cor3 Solutions builds your web presence, runs your back office, and fills your pipeline — a dedicated Philippines-based team that works in your timezone and reports like they sit in your office.</p>
+        <div class="hero-actions reveal">
+          <a href="#contact" class="btn btn-solid">Book a discovery call
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <a href="#work" class="btn btn-line">See our work</a>
+        </div>
+        <div class="hero-proof reveal">
+          <div class="proof-item">
+            <div class="proof-num">50+</div>
+            <div class="proof-label">Projects delivered</div>
           </div>
-          <div class="hero-stats reveal reveal-delay-4">
-            <div class="stat-item"><div class="stat-num">50+</div><div class="stat-label">Projects Done</div></div>
-            <div class="stat-item"><div class="stat-num">30+</div><div class="stat-label">Happy Clients</div></div>
-            <div class="stat-item"><div class="stat-num">7</div><div class="stat-label">Services</div></div>
+          <div class="proof-item">
+            <div class="proof-num">30+</div>
+            <div class="proof-label">Clients served</div>
+          </div>
+          <div class="proof-item">
+            <div class="proof-num">24h</div>
+            <div class="proof-label">Response time</div>
           </div>
         </div>
       </div>
-      <div class="col-lg-5 d-none d-lg-flex justify-content-center">
-          <div style="position:relative;">
-            <div class="hero-card-stack">
-              <div class="hero-card hero-card-top" style="margin-bottom:-8px;">
-                <div class="d-flex gap-3 align-items-center">
-                  <div class="spark-bar mid" style="height:18px"></div>
-                  <div class="spark-bar mid" style="height:30px"></div>
-                  <div class="spark-bar active" style="height:24px"></div>
-                  <div class="spark-bar mid" style="height:34px"></div>
-                </div>
-              </div>
-              <div class="hero-card hero-card-main">
-                <div class="floating-badge"><span class="badge-dot"></span> Live Project</div>
-                <div class="card-tag">Web Development</div>
-                <div class="card-metric">98<span class="unit">%</span></div>
-                <div class="card-metric-sub">Performance Score — Lighthouse</div>
-                <div class="card-sparkline">
-                  <div class="spark-bar mid" style="height:28%"></div>
-                  <div class="spark-bar mid" style="height:48%"></div>
-                  <div class="spark-bar mid" style="height:38%"></div>
-                  <div class="spark-bar mid" style="height:68%"></div>
-                  <div class="spark-bar active" style="height:82%"></div>
-                  <div class="spark-bar active" style="height:90%"></div>
-                  <div class="spark-bar active" style="height:100%"></div>
-                </div>
-                <div class="pixel-deco">
-                  <span class="on"></span><span></span><span class="on3"></span><span></span><span class="on2"></span>
-                  <span></span><span class="on2"></span><span></span><span class="on"></span><span></span>
-                  <span class="on3"></span><span></span><span class="on"></span><span></span><span class="on2"></span>
-                  <span></span><span class="on"></span><span></span><span class="on3"></span><span></span>
-                  <span class="on2"></span><span></span><span class="on"></span><span></span><span class="on3"></span>
-                </div>
-              </div>
-            </div>
-          </div>
+
+      <!-- Signature: live coverage card -->
+      <div class="coverage-card reveal" aria-label="Business-hours coverage across client timezones">
+        <div class="coverage-head">
+          <h3>Coverage, your hours</h3>
+          <span class="coverage-status">TEAM ONLINE</span>
         </div>
+        <p class="coverage-note">We schedule around your business day — not ours.</p>
+
+        <div class="tz-row">
+          <div class="tz-meta">
+            <span class="tz-city">New York · US East</span>
+            <span class="tz-clock" data-tz="America/New_York">—:—</span>
+          </div>
+          <div class="tz-bar"><span class="tz-fill"></span></div>
+        </div>
+        <div class="tz-row">
+          <div class="tz-meta">
+            <span class="tz-city">London · UK</span>
+            <span class="tz-clock" data-tz="Europe/London">—:—</span>
+          </div>
+          <div class="tz-bar"><span class="tz-fill"></span></div>
+        </div>
+        <div class="tz-row">
+          <div class="tz-meta">
+            <span class="tz-city">Sydney · AU</span>
+            <span class="tz-clock" data-tz="Australia/Sydney">—:—</span>
+          </div>
+          <div class="tz-bar"><span class="tz-fill"></span></div>
+        </div>
+
+        <p class="coverage-foot"><span class="swatch"></span>Your 9:00–17:00 business window, staffed</p>
+      </div>
     </div>
   </div>
 </section>
 
-    <!-- ══════════════════════════════════════
-     BRANDS / PARTNERS MARQUEE 
-══════════════════════════════════════ -->
-    <div id="brands">
-        <div class="container">
-            <p class="brands-heading">Brands & Partners We've Worked With</p>
-        </div>
-        <div class="marquee-wrap">
-            <div class="marquee-track">
+<!-- ══ CLIENTS ══ -->
+<div id="clients">
+  <div class="container">
+    <div class="client-strip reveal">
+      <span class="strip-label">Trusted by</span>
+      <span class="client-name">Lake O' Cali</span>
+      <span class="client-name">Goducate</span>
+      <span class="client-name">My Brother's Keeper</span>
+      <span class="client-name">Pragmax Tac</span>
+      <span class="client-name">1st Batangas PMFC</span>
+    </div>
+  </div>
+</div>
 
-                <div class="partner-card">
-                    <img src="partners/lake-cali-logo.png" alt="Lake O' Cali" class="partner-logo">
-                    <span class="partner-text-logo">LAKE O' CALI</span>
-                    <span class="partner-label">Resort & Tourism</span>
-                </div>
-
-                <div class="partner-card">
-                    <img src="partners/mbk.png" alt="MBK" class="partner-logo">
-                    <span class="partner-text-logo">MBK</span>
-                    <span class="partner-label">My Brother's Keeper</span>
-                </div>
-
-                <div class="partner-card">
-                    <img src="partners/pragman.png" alt="PRAGMAX TAC" class="partner-logo">
-                    <span class="partner-text-logo">PRAGMAX TAC</span>
-                    <span class="partner-label">Tactical Gear</span>
-                </div>
-
-                <div class="partner-card">
-                    <img src="partners/axyzgym.png" alt="AXYZ GYM" class="partner-logo">
-                    <span class="partner-text-logo">AXYZ GYM</span>
-                    <span class="partner-label">Fitness & Wellness</span>
-                </div>
-
-                <!-- ══ DUPLICATE SET for seamless infinite loop ══ -->
-                <div class="partner-card">
-                    <img src="partners/lake-cali-logo.png" alt="Lake O' Cali" class="partner-logo">
-                    <span class="partner-text-logo">LAKE O' CALI</span>
-                    <span class="partner-label">Resort & Tourism</span>
-                </div>
-
-                <div class="partner-card">
-                    <img src="partners/mbk.png" alt="MBK" class="partner-logo">
-                    <span class="partner-text-logo">MBK</span>
-                    <span class="partner-label">My Brother's Keeper</span>
-                </div>
-
-                <div class="partner-card">
-                    <img src="partners/pragman.png" alt="PRAGMAX TAC" class="partner-logo">
-                    <span class="partner-text-logo">PRAGMAX TAC</span>
-                    <span class="partner-label">Tactical Gear</span>
-                </div>
-
-                <div class="partner-card">
-                    <img src="partners/axyzgym.png" alt="AXYZ GYM" class="partner-logo">
-                    <span class="partner-text-logo">AXYZ GYM</span>
-                    <span class="partner-label">Fitness & Wellness</span>
-                </div>
-
-            </div>
-        </div>
+<!-- ══ SERVICES ══ -->
+<section id="services">
+  <div class="container">
+    <div class="services-head">
+      <p class="eyebrow reveal">Services</p>
+      <h2 class="section-title reveal">Four things, done properly.</h2>
+      <p class="section-lede reveal">We deliberately keep our service list short. Each engagement gets a dedicated lead, a clear scope, and weekly reporting — so you always know what's shipping and when.</p>
     </div>
 
-    <!-- ══════════════════════════════════════
-     LIVE SITES
-══════════════════════════════════════ -->
-    <section id="live-sites">
-        <div class="container">
-            <div class="row align-items-end mb-5">
-                <div class="col-lg-6">
-                    <p class="section-label reveal">Live &amp; Deployed</p>
-                    <h2 class="section-title reveal reveal-delay-1">Websites We've <span class="text-accent">Built &amp; Launched</span></h2>
-                </div>
-                <div class="col-lg-6 d-flex align-items-end justify-content-lg-end">
-                    <a href="portfolio-web.html" class="btn-ghost-c reveal reveal-delay-2" style="font-size:0.72rem;padding:0.45rem 1.1rem;">
-                        View All Web Projects <i class="bi bi-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-            <div class="row g-4">
-                <div class="col-sm-6 col-lg-4 reveal">
-                    <div class="live-site-card">
-                        <a href="https://locv2.vercel.app/" target="_blank" rel="noopener noreferrer" class="live-site-thumb" style="background:linear-gradient(135deg,#a8d8f0,#4a9fc8);" aria-label="Visit Lake O' Cali">
-                            <div class="live-site-browser">
-                                <div class="browser-bar">
-                                    <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
-                                    <span class="browser-url">locv2.vercel.app</span>
-                                </div>
-                                <div class="browser-screen">
-                                    <div class="browser-emoji">🌊</div>
-                                </div>
-                            </div>
-                            <div class="live-site-visit-pill"><i class="bi bi-box-arrow-up-right"></i> Visit Site</div>
-                        </a>
-                        <div class="live-site-body">
-                            <div class="live-site-meta">
-                                <span class="live-site-type">Lake O' Cali</span>
-                                <span class="live-dot"></span>
-                                <span class="live-site-status"><span class="live-pulse"></span>Live</span>
-                            </div>
-                            <h4 class="live-site-name">Lake O' Cali</h4>
-                            <p class="live-site-desc">Resort & tourism website with custom booking engine, drone gallery, and mobile-first design.</p>
-                            <div class="live-site-tags"><span class="stag">React</span><span class="stag">Booking Engine</span><span class="stag">SEO</span><span class="stag">Responsive</span></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-lg-4 reveal reveal-delay-1">
-                    <div class="live-site-card">
-                        <a href="https://www.batangas1pmfc.com/" target="_blank" rel="noopener noreferrer" class="live-site-thumb" style="background:linear-gradient(135deg,#c8d0f0,#5060c0);" aria-label="Visit 1st Batangas PMFC">
-                            <div class="live-site-browser">
-                                <div class="browser-bar">
-                                    <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
-                                    <span class="browser-url">www.batangas1pmfc.com</span>
-                                </div>
-                                <div class="browser-screen">
-                                    <div class="browser-emoji">🛡️</div>
-                                </div>
-                            </div>
-                            <div class="live-site-visit-pill"><i class="bi bi-box-arrow-up-right"></i> Visit Site</div>
-                        </a>
-                        <div class="live-site-body">
-                            <div class="live-site-meta">
-                                <span class="live-site-type">PNP Batangas</span>
-                                <span class="live-dot"></span>
-                                <span class="live-site-status"><span class="live-pulse"></span>Live</span>
-                            </div>
-                            <h4 class="live-site-name">1st Batangas PMFC</h4>
-                            <p class="live-site-desc">Official website for the 1st Batangas Provincial Mobile Force Company — government & institutional.</p>
-                            <div class="live-site-tags"><span class="stag">Government</span><span class="stag">Institutional</span><span class="stag">Web Design</span></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-lg-4 reveal reveal-delay-2">
-                    <div class="live-site-card">
-                        <a href="https://mbk-sigma.vercel.app/" target="_blank" rel="noopener noreferrer" class="live-site-thumb" style="background:linear-gradient(135deg,#b8e8d0,#3aaa72);" aria-label="Visit My Brother's Keeper">
-                            <div class="live-site-browser">
-                                <div class="browser-bar">
-                                    <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
-                                    <span class="browser-url">mbk-sigma.vercel.app</span>
-                                </div>
-                                <div class="browser-screen">
-                                    <div class="browser-emoji">🤝</div>
-                                </div>
-                            </div>
-                            <div class="live-site-visit-pill"><i class="bi bi-box-arrow-up-right"></i> Visit Site</div>
-                        </a>
-                        <div class="live-site-body">
-                            <div class="live-site-meta">
-                                <span class="live-site-type">MBK Philippines</span>
-                                <span class="live-dot"></span>
-                                <span class="live-site-status"><span class="live-pulse"></span>Live</span>
-                            </div>
-                            <h4 class="live-site-name">My Brother's Keeper</h4>
-                            <p class="live-site-desc">Non-profit community platform with volunteer programs, member portal, and donation features.</p>
-                            <div class="live-site-tags"><span class="stag">Non-Profit</span><span class="stag">Community</span><span class="stag">Web Design</span></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-lg-4 reveal">
-                    <div class="live-site-card">
-                        <a href="https://www.jadesalvador.com/" target="_blank" rel="noopener noreferrer" class="live-site-thumb" style="background:linear-gradient(135deg,#f0c8e8,#c060a0);" aria-label="Visit Jade Salvador">
-                            <div class="live-site-browser">
-                                <div class="browser-bar">
-                                    <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
-                                    <span class="browser-url">www.jadesalvador.com</span>
-                                </div>
-                                <div class="browser-screen">
-                                    <div class="browser-emoji">✨</div>
-                                </div>
-                            </div>
-                            <div class="live-site-visit-pill"><i class="bi bi-box-arrow-up-right"></i> Visit Site</div>
-                        </a>
-                        <div class="live-site-body">
-                            <div class="live-site-meta">
-                                <span class="live-site-type">Jade Salvador</span>
-                                <span class="live-dot"></span>
-                                <span class="live-site-status"><span class="live-pulse"></span>Live</span>
-                            </div>
-                            <h4 class="live-site-name">Jade Salvador</h4>
-                            <p class="live-site-desc">Personal brand website for a multi-hyphenate talent — Executive VA, model, and actress.</p>
-                            <div class="live-site-tags"><span class="stag">Personal Brand</span><span class="stag">Portfolio</span><span class="stag">Video</span></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-lg-4 reveal reveal-delay-1">
-                    <div class="live-site-card">
-                        <a href="https://goducate.vercel.app/" target="_blank" rel="noopener noreferrer" class="live-site-thumb" style="background:linear-gradient(135deg,#f8e0a8,#e09828);" aria-label="Visit Goducate">
-                            <div class="live-site-browser">
-                                <div class="browser-bar">
-                                    <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
-                                    <span class="browser-url">goducate.vercel.app</span>
-                                </div>
-                                <div class="browser-screen">
-                                    <div class="browser-emoji">📚</div>
-                                </div>
-                            </div>
-                            <div class="live-site-visit-pill"><i class="bi bi-box-arrow-up-right"></i> Visit Site</div>
-                        </a>
-                        <div class="live-site-body">
-                            <div class="live-site-meta">
-                                <span class="live-site-type">Goducate</span>
-                                <span class="live-dot"></span>
-                                <span class="live-site-status"><span class="live-pulse"></span>Live</span>
-                            </div>
-                            <h4 class="live-site-name">Goducate</h4>
-                            <p class="live-site-desc">Non-profit organization empowering communities across Asia through education and outreach.</p>
-                            <div class="live-site-tags"><span class="stag">Non-Profit</span><span class="stag">Multi-page</span><span class="stag">Singapore</span></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-sm-6 col-lg-4 reveal reveal-delay-2">
-                    <div class="live-site-card">
-                        <a href="https://cor3-solutions.vercel.app/" target="_blank" rel="noopener noreferrer" class="live-site-thumb" style="background:linear-gradient(135deg,#c8b8f8,#7060d8);" aria-label="Visit Cor3 Solutions v1">
-                            <div class="live-site-browser">
-                                <div class="browser-bar">
-                                    <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
-                                    <span class="browser-url">cor3-solutions.vercel.app</span>
-                                </div>
-                                <div class="browser-screen">
-                                    <div class="browser-emoji">⚡</div>
-                                </div>
-                            </div>
-                            <div class="live-site-visit-pill"><i class="bi bi-box-arrow-up-right"></i> Visit Site</div>
-                        </a>
-                        <div class="live-site-body">
-                            <div class="live-site-meta">
-                                <span class="live-site-type">Cor3 Solutions</span>
-                                <span class="live-dot"></span>
-                                <span class="live-site-status"><span class="live-pulse"></span>Live</span>
-                            </div>
-                            <h4 class="live-site-name">Cor3 Solutions v1</h4>
-                            <p class="live-site-desc">Our own agency website — the first version that started it all, built to showcase our identity.</p>
-                            <div class="live-site-tags"><span class="stag">Agency</span><span class="stag">Branding</span><span class="stag">Our Work</span></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ══════════════════════════════════════
-     SERVICES
-══════════════════════════════════════ -->
-    <section id="services">
-        <div class="container">
-            <div class="row align-items-end mb-5">
-                <div class="col-lg-6">
-                    <p class="section-label reveal">What We Do</p>
-                    <h2 class="section-title reveal reveal-delay-1">Full-Stack <span class="text-accent">Digital</span> Services</h2>
-                </div>
-                <div class="col-lg-6">
-                    <p class="section-desc reveal reveal-delay-2">From web development and AI-powered systems to CRM automation, email marketing, Kajabi setup, and content creation — Cor3 handles the complete digital stack for growth-focused businesses.</p>
-                </div>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6 reveal">
-                    <div class="service-card">
-                        <span class="service-num">01</span>
-                        <div class="service-icon"><i class="bi bi-code-slash"></i></div>
-                        <h4>Web Dev & Machine Learning</h4>
-                        <p>Fast, responsive websites and custom web applications — enhanced with practical ML
-                            integrations like recommendation engines, predictive analytics, and AI-powered features
-                            built directly into your product.</p>
-                        <div class="service-tags"><span class="stag">React</span><span class="stag">Python</span><span
-                                class="stag">TensorFlow</span><span class="stag">SEO</span><span
-                                class="stag">APIs</span></div>
-                    </div>
-                </div>
-                <div class="col-md-6 reveal reveal-delay-1">
-                    <div class="service-card">
-                        <span class="service-num">02</span>
-                        <div class="service-icon"><i class="bi bi-kanban"></i></div>
-                        <h4>Admin Task Management</h4>
-                        <p>Custom admin dashboards and task management systems that eliminate manual work — with
-                            role-based access, automated workflows, billing, scheduling, and full CRUD operations.</p>
-                        <div class="service-tags"><span class="stag">Dashboards</span><span
-                                class="stag">Workflow</span><span class="stag">Automation</span><span
-                                class="stag">CRUD</span></div>
-                    </div>
-                </div>
-                <div class="col-md-6 reveal reveal-delay-2">
-                    <div class="service-card">
-                        <span class="service-num">03</span>
-                        <div class="service-icon"><i class="bi bi-megaphone"></i></div>
-                        <h4>Social Media</h4>
-                        <p>Strategic content planning, community management, and data-driven campaigns that grow your
-                            audience and turn followers into customers.</p>
-                        <div class="service-tags"><span class="stag">Meta Ads</span><span
-                                class="stag">TikTok</span><span class="stag">Analytics</span></div>
-                    </div>
-                </div>
-                <div class="col-md-6 reveal reveal-delay-3">
-                    <div class="service-card">
-                        <span class="service-num">04</span>
-                        <div class="service-icon"><i class="bi bi-camera-video"></i></div>
-                        <h4>UGC Content</h4>
-                        <p>Authentic, creator-style content that builds trust, drives conversions, and feels native on
-                            every platform — from Reels to paid ad creatives.</p>
-                        <div class="service-tags"><span class="stag">Video Ads</span><span
-                                class="stag">Reels</span><span class="stag">Shorts</span></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Platform & Marketing Services row -->
-            <div class="row g-4 mt-0">
-                <div class="col-md-4 reveal">
-                    <div class="service-card">
-                        <span class="service-num">05</span>
-                        <div class="service-icon"><i class="bi bi-envelope-paper"></i></div>
-                        <h4>Email Campaign</h4>
-                        <p>Targeted email marketing strategies, automated drip sequences, and high-converting newsletters — designed to nurture leads, retain customers, and drive measurable revenue.</p>
-                        <div class="service-tags"><span class="stag">Drip Sequences</span><span class="stag">Segmentation</span><span class="stag">A/B Testing</span><span class="stag">Analytics</span></div>
-                    </div>
-                </div>
-                <div class="col-md-4 reveal reveal-delay-1">
-                    <div class="service-card">
-                        <span class="service-num">06</span>
-                        <div class="service-icon"><i class="bi bi-layers"></i></div>
-                        <h4>Kajabi Setup & Management</h4>
-                        <p>Complete Kajabi builds — branded course portals, membership communities, sales funnels, landing pages, checkout flows, and automated email sequences ready to launch.</p>
-                        <div class="service-tags"><span class="stag">Courses</span><span class="stag">Funnels</span><span class="stag">Membership</span><span class="stag">Kajabi</span></div>
-                    </div>
-                </div>
-                <div class="col-md-4 reveal reveal-delay-2">
-                    <div class="service-card">
-                        <span class="service-num">07</span>
-                        <div class="service-icon"><i class="bi bi-diagram-3"></i></div>
-                        <h4>Go High Level (GHL)</h4>
-                        <p>Full GHL build-out — CRM setup, multi-step sales pipelines, automated follow-up workflows, appointment booking, reputation management, and SMS/email campaigns.</p>
-                        <div class="service-tags"><span class="stag">CRM</span><span class="stag">Pipelines</span><span class="stag">Automation</span><span class="stag">GHL</span></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- ══════════════════════════════════════
-     TOOLS & PLATFORMS STRIP
-══════════════════════════════════════ -->
-    <div id="tools">
-        <div class="container">
-            <p class="brands-heading">Platforms &amp; Tools We Specialize In</p>
-            <div class="tools-grid">
-                <div class="tool-chip"><i class="bi bi-layers"></i> Kajabi</div>
-                <div class="tool-chip"><i class="bi bi-diagram-3"></i> Go High Level</div>
-                <div class="tool-chip"><i class="bi bi-envelope-paper"></i> Mailchimp / ConvertKit</div>
-                <div class="tool-chip"><i class="bi bi-meta"></i> Meta Ads</div>
-                <div class="tool-chip"><i class="bi bi-tiktok"></i> TikTok Ads</div>
-                <div class="tool-chip"><i class="bi bi-code-slash"></i> React &amp; Next.js</div>
-                <div class="tool-chip"><i class="bi bi-cpu"></i> Python / ML</div>
-                <div class="tool-chip"><i class="bi bi-camera-video-fill"></i> CapCut</div>
-                <div class="tool-chip"><i class="bi bi-palette2"></i> Canva</div>
-                <div class="tool-chip"><i class="bi bi-graph-up-arrow"></i> Google Analytics</div>
-                <div class="tool-chip"><i class="bi bi-chat-dots"></i> Notion / ClickUp</div>
-            </div>
-        </div>
+    <div class="service-row reveal">
+      <span class="service-index">/01</span>
+      <div class="service-main">
+        <h3>Web Development</h3>
+        <p>Fast, responsive websites and web applications built to convert — from marketing sites and booking engines to e-commerce storefronts and custom dashboards. Launched, maintained, and measured.</p>
+      </div>
+      <div>
+        <p class="includes-label">Includes</p>
+        <ul class="service-includes">
+          <li>Custom sites &amp; web apps (React, Next.js)</li>
+          <li>E-commerce &amp; booking systems</li>
+          <li>SEO, performance &amp; analytics setup</li>
+          <li>Ongoing maintenance &amp; support</li>
+        </ul>
+      </div>
     </div>
 
+    <div class="service-row reveal">
+      <span class="service-index">/02</span>
+      <div class="service-main">
+        <h3>Virtual Assistant Services</h3>
+        <p>Trained, English-fluent VAs who take the recurring work off your plate — inbox and calendar, CRM upkeep, customer support, research, and platform administration — with documented processes from day one.</p>
+      </div>
+      <div>
+        <p class="includes-label">Includes</p>
+        <ul class="service-includes">
+          <li>Executive &amp; admin support</li>
+          <li>CRM management (GoHighLevel, HubSpot)</li>
+          <li>Email &amp; funnel platforms (Kajabi, Mailchimp)</li>
+          <li>Customer support &amp; data entry</li>
+        </ul>
+      </div>
+    </div>
 
-    <!-- ══════════════════════════════════════
-     PORTFOLIO — Category index cards
-══════════════════════════════════════ -->
-    <section id="portfolio">
-        <div class="container">
-            <div class="row align-items-end mb-5">
-                <div class="col-lg-6">
-                    <p class="section-label reveal">Portfolio</p>
-                    <h2 class="section-title reveal reveal-delay-1">Sample <span class="text-accent">Works</span></h2>
-                </div>
-                <div class="col-lg-6">
-                    <p class="section-desc reveal reveal-delay-2">Browse our work by category — each page dives deep
-                        into the projects, results, and creative process behind the work.</p>
-                </div>
-            </div>
+    <div class="service-row reveal">
+      <span class="service-index">/03</span>
+      <div class="service-main">
+        <h3>Project Management</h3>
+        <p>A dedicated project manager who keeps your initiatives on schedule — coordinating vendors and internal teams, running standups, tracking milestones, and flagging risks before they become delays.</p>
+      </div>
+      <div>
+        <p class="includes-label">Includes</p>
+        <ul class="service-includes">
+          <li>Planning, timelines &amp; milestone tracking</li>
+          <li>Team &amp; vendor coordination</li>
+          <li>Tooling setup (ClickUp, Notion, Asana)</li>
+          <li>Weekly status reports</li>
+        </ul>
+      </div>
+    </div>
 
-            <div class="row g-4 portfolio-cat-grid">
+    <div class="service-row reveal">
+      <span class="service-index">/04</span>
+      <div class="service-main">
+        <h3>B2B Lead Generation &amp; Outreach</h3>
+        <p>Researched prospect lists and personalised outreach campaigns that put qualified conversations on your calendar — built on your ideal customer profile, not scraped spray-and-pray lists.</p>
+      </div>
+      <div>
+        <p class="includes-label">Includes</p>
+        <ul class="service-includes">
+          <li>ICP research &amp; verified list building</li>
+          <li>Cold email &amp; LinkedIn campaigns</li>
+          <li>Follow-up sequences &amp; appointment setting</li>
+          <li>Campaign reporting &amp; optimisation</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
-                <!-- Web Dev & ML -->
-                <div class="col-sm-6 col-lg-3 reveal">
-                    <a href="portfolio-web.html" class="cat-card" data-cat="web">
-                        <div class="cat-card-banner">
-                            <div class="cat-icon-wrap"><i class="bi bi-code-slash"></i></div>
-                            <span class="cat-count-badge">3 Projects</span>
-                        </div>
-                        <div class="cat-card-body">
-                            <p class="cat-card-label">Category 01</p>
-                            <h3 class="cat-card-title">Web Dev &amp; ML</h3>
-                            <p class="cat-card-desc">High-performance websites and ML-powered features — from custom web
-                                apps to AI integrations built into your product.</p>
-                            <div class="cat-card-tags">
-                                <span class="stag">React</span><span class="stag">Python</span><span
-                                    class="stag">ML</span><span class="stag">SEO</span>
-                            </div>
-                            <span class="cat-card-arrow">Explore <i class="bi bi-arrow-right"></i></span>
-                        </div>
-                    </a>
-                </div>
+<!-- ══ WORK ══ -->
+<section id="work">
+  <div class="container">
+    <div class="work-head">
+      <div>
+        <p class="eyebrow reveal">Selected work</p>
+        <h2 class="section-title reveal">Live and in production.</h2>
+      </div>
+      <a href="work.html" class="btn btn-line reveal">Full portfolio
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </a>
+    </div>
 
-                <!-- Admin Task Management -->
-                <div class="col-sm-6 col-lg-3 reveal reveal-delay-1">
-                    <a href="portfolio-admin.html" class="cat-card" data-cat="admin">
-                        <div class="cat-card-banner">
-                            <div class="cat-icon-wrap"><i class="bi bi-kanban"></i></div>
-                            <span class="cat-count-badge">1 Project</span>
-                        </div>
-                        <div class="cat-card-body">
-                            <p class="cat-card-label">Category 02</p>
-                            <h3 class="cat-card-title">Task Management</h3>
-                            <p class="cat-card-desc">Custom dashboards and task management systems that eliminate manual
-                                work and automate operations.</p>
-                            <div class="cat-card-tags">
-                                <span class="stag">Dashboards</span><span class="stag">Workflow</span><span
-                                    class="stag">CRUD</span>
-                            </div>
-                            <span class="cat-card-arrow">Explore <i class="bi bi-arrow-right"></i></span>
-                        </div>
-                    </a>
-                </div>
-
-                <!-- Social Media -->
-                <div class="col-sm-6 col-lg-3 reveal reveal-delay-2">
-                    <a href="portfolio-social.html" class="cat-card" data-cat="social">
-                        <div class="cat-card-banner">
-                            <div class="cat-icon-wrap"><i class="bi bi-megaphone"></i></div>
-                            <span class="cat-count-badge">2 Projects</span>
-                        </div>
-                        <div class="cat-card-body">
-                            <p class="cat-card-label">Category 03</p>
-                            <h3 class="cat-card-title">Social Media</h3>
-                            <p class="cat-card-desc">Strategic campaigns and community management that drive real,
-                                measurable growth.</p>
-                            <div class="cat-card-tags">
-                                <span class="stag">Meta Ads</span><span class="stag">TikTok</span><span
-                                    class="stag">Analytics</span>
-                            </div>
-                            <span class="cat-card-arrow">Explore <i class="bi bi-arrow-right"></i></span>
-                        </div>
-                    </a>
-                </div>
-
-                <!-- UGC Content -->
-                <div class="col-sm-6 col-lg-3 reveal reveal-delay-3">
-                    <a href="portfolio-ugc.html" class="cat-card" data-cat="ugc">
-                        <div class="cat-card-banner">
-                            <div class="cat-icon-wrap"><i class="bi bi-camera-video"></i></div>
-                            <span class="cat-count-badge">2 Projects</span>
-                        </div>
-                        <div class="cat-card-body">
-                            <p class="cat-card-label">Category 04</p>
-                            <h3 class="cat-card-title">UGC Content</h3>
-                            <p class="cat-card-desc">Creator-style videos and authentic content that converts on every
-                                platform.</p>
-                            <div class="cat-card-tags">
-                                <span class="stag">Reels</span><span class="stag">Shorts</span><span class="stag">Video
-                                    Ads</span>
-                            </div>
-                            <span class="cat-card-arrow">Explore <i class="bi bi-arrow-right"></i></span>
-                        </div>
-                    </a>
-                </div>
-
-            </div>
+    <div class="work-grid">
+      <a href="https://locv2.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
+        <div class="work-thumb">
+          <div class="work-browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">locv2.vercel.app</span></div>
+            <div class="browser-screen"><img src="assets/work-lakeocali.jpg" alt="Screenshot of the Lake O' Cali resort website" loading="lazy" /></div>
+          </div>
         </div>
-    </section>
-
-
-    <!-- ══════════════════════════════════════
-     PROCESS
-══════════════════════════════════════ -->
-    <section id="process">
-        <div class="container">
-            <div class="row gy-5">
-                <div class="col-lg-4">
-                    <p class="section-label reveal">How It Works</p>
-                    <h2 class="section-title reveal reveal-delay-1">Our Simple <span class="text-accent">Process</span>
-                    </h2>
-                    <p class="section-desc reveal reveal-delay-2">We keep things lean, fast, and collaborative — no
-                        bloated timelines, no surprises.</p>
-                </div>
-                <div class="col-lg-7 offset-lg-1">
-                    <div class="process-step reveal">
-                        <div class="step-num">01</div>
-                        <div class="step-body">
-                            <h5>Discovery Call</h5>
-                            <p>We get to know your brand, goals, and challenges. No cookie-cutter approach — every
-                                project starts with listening.</p>
-                        </div>
-                    </div>
-                    <div class="process-step reveal reveal-delay-1">
-                        <div class="step-num">02</div>
-                        <div class="step-body">
-                            <h5>Strategy & Proposal</h5>
-                            <p>We craft a tailored plan with clear deliverables, timeline, and pricing. You see
-                                everything before we start.</p>
-                        </div>
-                    </div>
-                    <div class="process-step reveal reveal-delay-2">
-                        <div class="step-num">03</div>
-                        <div class="step-body">
-                            <h5>Execution & Iteration</h5>
-                            <p>Our team gets to work with regular check-ins and transparent updates. Revisions are part
-                                of the process.</p>
-                        </div>
-                    </div>
-                    <div class="process-step reveal reveal-delay-3">
-                        <div class="step-num">04</div>
-                        <div class="step-body">
-                            <h5>Launch & Support</h5>
-                            <p>We go live together and stick around to ensure everything runs smoothly. Your growth is
-                                our success.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <div class="work-body">
+          <div class="work-meta"><span class="work-type">Web development · Hospitality</span><span class="work-live">● LIVE</span></div>
+          <h3>Lake O' Cali</h3>
+          <p>Resort website with a custom booking engine and mobile-first gallery — built to turn browsers into booked guests.</p>
+          <span class="work-visit">Visit site
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
         </div>
-    </section>
+      </a>
 
-
-    <!-- ══════════════════════════════════════
-     CONTACT
-══════════════════════════════════════ -->
-    <section id="contact">
-        <div class="container">
-            <div class="text-center mb-5">
-                <p class="section-label reveal" style="justify-content:center">Get In Touch</p>
-                <h2 class="section-title reveal reveal-delay-1">Let's Build Something <span
-                        class="text-accent">Great</span></h2>
-                <p class="section-desc mx-auto reveal reveal-delay-2">Ready to level up your brand? Drop us a message
-                    and we'll get back to you within 24 hours.</p>
-            </div>
-            <div class="row g-4 justify-content-center">
-                <div class="col-lg-4">
-                    <div class="contact-card h-100 reveal">
-                        <p class="section-label mb-3">Contact Info</p>
-                        <div class="contact-info-item">
-                            <div class="ci-icon"><i class="bi bi-telephone"></i></div>
-                            <div>
-                                <div class="ci-label">Phone / WhatsApp</div>
-                                <div class="ci-value">+63 995 660 5675</div>
-                            </div>
-                        </div>
-                        <div class="contact-info-item">
-                            <div class="ci-icon"><i class="bi bi-envelope"></i></div>
-                            <div>
-                                <div class="ci-label">Email</div>
-                                <div class="ci-value"><a href="mailto:Cor3Solutions@gmail.com">Cor3Solutions@gmail.com</a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="contact-info-item">
-                            <div class="ci-icon"><i class="bi bi-geo-alt"></i></div>
-                            <div>
-                                <div class="ci-label">Based In</div>
-                                <div class="ci-value">Philippines 🇵🇭 — Remote-Friendly</div>
-                            </div>
-                        </div>
-                        <div class="divider my-2"></div>
-                        <div class="ci-label mt-3 mb-2">Follow Us</div>
-                        <div class="social-links">
-                            <a href="#" class="soc-btn" title="Facebook" aria-label="Facebook"><i
-                                    class="bi bi-facebook"></i></a>
-                            <a href="#" class="soc-btn" title="Instagram" aria-label="Instagram"><i
-                                    class="bi bi-instagram"></i></a>
-                            <a href="#" class="soc-btn" title="LinkedIn" aria-label="LinkedIn"><i
-                                    class="bi bi-linkedin"></i></a>
-                            <a href="#" class="soc-btn" title="YouTube" aria-label="YouTube"><i
-                                    class="bi bi-youtube"></i></a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-7">
-                    <div class="contact-card reveal reveal-delay-1">
-                        <p class="section-label mb-4">Send a Message</p>
-                        <form id="contactForm" novalidate>
-                            <div class="row g-3">
-                                <div class="col-md-6">
-                                    <label class="form-label-c">Your Name</label>
-                                    <input type="text" class="form-control-c" placeholder="Juan dela Cruz" required />
-                                </div>
-                                <div class="col-md-6">
-                                    <label class="form-label-c">Email Address</label>
-                                    <input type="email" class="form-control-c" placeholder="you@email.com" required />
-                                </div>
-                                <div class="col-12">
-                                    <label class="form-label-c">Service Interested In</label>
-                                    <select class="form-select-c" required>
-                                        <option value="" disabled selected>Select a service…</option>
-                                        <option>Web Development</option>
-                                        <option>Admin Task Management</option>
-                                        <option>Social Media Management</option>
-                                        <option>UGC Content</option>
-                                        <option>Email Campaign Management</option>
-                                        <option>Kajabi Setup &amp; Management</option>
-                                        <option>Go High Level (GHL)</option>
-                                        <option>Machine Learning Integration</option>
-                                        <option>Full Package</option>
-                                    </select>
-                                </div>
-                                <div class="col-12">
-                                    <label class="form-label-c">Message</label>
-                                    <textarea class="form-control-c" rows="5"
-                                        placeholder="Tell us about your project, goals, and timeline…"
-                                        required></textarea>
-                                </div>
-                                <div class="col-12">
-                                    <button type="submit" class="btn-primary-c w-100"
-                                        style="border-radius:var(--radius); justify-content:center;">
-                                        Send Message <i class="bi bi-send"></i>
-                                    </button>
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </div>
+      <a href="https://goducate.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
+        <div class="work-thumb">
+          <div class="work-browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">goducate.vercel.app</span></div>
+            <div class="browser-screen"><img src="assets/work-goducate.jpg" alt="Screenshot of the Goducate website" loading="lazy" /></div>
+          </div>
         </div>
-    </section>
-
-
-    <!-- ══════════════════════════════════════
-     FOOTER
-══════════════════════════════════════ -->
-    <footer>
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-4">
-                    <div class="footer-logo-wrap">
-                        <img src="logo.png" alt="Cor3 Solutions" class="footer-logo-img" />
-                        <span class="footer-logo-text">COR3 SOLUTIONS</span>
-                    </div>
-                    <p class="footer-tagline">Smart Solutions for Modern Businesses</p>
-                    <p class="footer-body-text">A Philippines-based digital agency delivering web systems, ML solutions,
-                        social media, and content for brands that want to stand out.</p>
-                </div>
-                <div class="col-6 col-lg-2 offset-lg-2">
-                    <p class="section-label mb-3">Services</p>
-                    <nav class="footer-nav">
-                        <a href="#services">Web Development</a>
-                        <a href="#services">Social Media</a>
-                        <a href="#services">Email Campaign</a>
-                        <a href="#services">Kajabi Setup</a>
-                        <a href="#services">Go High Level</a>
-                        <a href="#services">UGC Content</a>
-                    </nav>
-                </div>
-                <div class="col-6 col-lg-2">
-                    <p class="section-label mb-3">Company</p>
-                    <nav class="footer-nav">
-                        <a href="#portfolio">Portfolio</a>
-                        <a href="#process">Process</a>
-                        <a href="#contact">Contact</a>
-                    
-            <a href="privacy-policy.html">Privacy Policy</a>
-          </nav>
-                </div>
-                <div class="col-lg-2">
-                    <p class="section-label mb-3">Social</p>
-                    <nav class="footer-nav">
-                        <a href="#">Facebook</a>
-                        <a href="#">Instagram</a>
-                        <a href="#">LinkedIn</a>
-                        <a href="#">YouTube</a>
-                    </nav>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <span class="footer-copy">© 2026 Cor3 Solutions. All rights reserved.</span>
-                <span class="footer-copy"><span class="highlight">+63 995 660 5675 · <a href="mailto:Cor3Solutions@gmail.com">Cor3Solutions@gmail.com</a></span></span>
-            </div>
+        <div class="work-body">
+          <div class="work-meta"><span class="work-type">Web development · Non-profit</span><span class="work-live">● LIVE</span></div>
+          <h3>Goducate</h3>
+          <p>Multi-page platform for a Singapore-based non-profit advancing education programs across Asia.</p>
+          <span class="work-visit">Visit site
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
         </div>
-    </footer>
+      </a>
 
+      <a href="https://www.batangas1pmfc.com/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
+        <div class="work-thumb">
+          <div class="work-browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">batangas1pmfc.com</span></div>
+            <div class="browser-screen"><img src="assets/work-batangas.jpg" alt="Screenshot of the 1st Batangas PMFC website" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="work-body">
+          <div class="work-meta"><span class="work-type">Web development · Government</span><span class="work-live">● LIVE</span></div>
+          <h3>1st Batangas PMFC</h3>
+          <p>Official website for a provincial mobile force company — institutional design with public information architecture.</p>
+          <span class="work-visit">Visit site
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
+        </div>
+      </a>
 
-    <!-- ══════════════════════════════════════
-     SCRIPTS
-══════════════════════════════════════ -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <script src="script.js"></script>
+      <a href="https://www.jadesalvador.com/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
+        <div class="work-thumb">
+          <div class="work-browser">
+            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">jadesalvador.com</span></div>
+            <div class="browser-screen"><img src="assets/work-jade.jpg" alt="Screenshot of the Jade Salvador website" loading="lazy" /></div>
+          </div>
+        </div>
+        <div class="work-body">
+          <div class="work-meta"><span class="work-type">Web development · Personal brand</span><span class="work-live">● LIVE</span></div>
+          <h3>Jade Salvador</h3>
+          <p>Personal brand site for a multi-hyphenate talent — portfolio, video, and enquiry flow on a custom domain.</p>
+          <span class="work-visit">Visit site
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
 
+<!-- ══ PROCESS ══ -->
+<section id="process">
+  <div class="container">
+    <p class="eyebrow reveal">How we work</p>
+    <h2 class="section-title reveal">A short path from first call to first deliverable.</h2>
+
+    <div class="process-grid">
+      <div class="process-step reveal">
+        <div class="step-num">STEP 01</div>
+        <h3>Discovery call</h3>
+        <p>A 30-minute conversation about your goals, current setup, and where you're losing time.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">STEP 02</div>
+        <h3>Scope &amp; proposal</h3>
+        <p>A written proposal with deliverables, timeline, and pricing. No surprises after signing.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">STEP 03</div>
+        <h3>Onboard &amp; execute</h3>
+        <p>Your dedicated team starts within days, with documented processes and weekly check-ins.</p>
+      </div>
+      <div class="process-step reveal">
+        <div class="step-num">STEP 04</div>
+        <h3>Report &amp; refine</h3>
+        <p>Clear reporting on what shipped and what's next. We adjust scope as your needs grow.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ASSURANCE ══ -->
+<section id="why">
+  <div class="container">
+    <p class="eyebrow reveal">Why teams stay with us</p>
+    <h2 class="section-title reveal">Built for clients we never meet in person.</h2>
+    <p class="section-lede reveal">Working with a remote team overseas only works when communication is airtight. We've designed everything around that.</p>
+
+    <div class="why-grid">
+      <figure class="team-figure reveal">
+        <img src="assets/team.jpg" alt="The Global Cor3 Solutions team" loading="lazy" />
+        <figcaption>The team behind your operations — Batangas, Philippines.</figcaption>
+      </figure>
+      <div class="assure-stack">
+      <div class="assure-card reveal">
+        <p class="assure-mark">01 / ACCOUNTABILITY</p>
+        <h3>One point of contact</h3>
+        <p>Every engagement has a named lead who owns your outcomes. You never chase updates across five people.</p>
+      </div>
+      <div class="assure-card reveal">
+        <p class="assure-mark">02 / VISIBILITY</p>
+        <h3>Written weekly reports</h3>
+        <p>What was done, what's in progress, what's blocked — in your inbox every week, without asking.</p>
+      </div>
+      <div class="assure-card reveal">
+        <p class="assure-mark">03 / FLEXIBILITY</p>
+        <h3>Scale up or down</h3>
+        <p>Start with one service or one VA, and expand as trust builds. No long lock-in required to begin.</p>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact">
+  <div class="container">
+    <p class="eyebrow reveal">Contact</p>
+    <h2 class="section-title reveal">Tell us what's slowing you down.</h2>
+    <p class="section-lede reveal">Send a short message about your business and what you need help with. We'll reply within one business day with honest next steps — including whether we're the right fit.</p>
+
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="contact-channel">
+          <p class="ch-label">Email</p>
+          <p class="ch-value"><a href="mailto:Cor3Solutions@gmail.com">Cor3Solutions@gmail.com</a></p>
+        </div>
+        <div class="contact-channel">
+          <p class="ch-label">Phone / WhatsApp</p>
+          <p class="ch-value">+63 995 660 5675</p>
+        </div>
+        <div class="contact-channel">
+          <p class="ch-label">Base of operations</p>
+          <p class="ch-value">Philippines — serving US, UK &amp; AU clients</p>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="cf-name">Your name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" placeholder="Alex Carter" required />
+          </div>
+          <div class="form-field">
+            <label for="cf-email">Work email</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" placeholder="alex@company.com" required />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="cf-service">What do you need help with?</label>
+          <select id="cf-service" name="service" required>
+            <option value="" disabled selected>Select a service…</option>
+            <option>Web Development</option>
+            <option>Virtual Assistant Services</option>
+            <option>Project Management</option>
+            <option>B2B Lead Generation &amp; Outreach</option>
+            <option>Not sure yet — let's talk</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="cf-message">Tell us about your business</label>
+          <textarea id="cf-message" name="message" placeholder="What you do, what's eating your time, and any timeline in mind…" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-solid w-100">Send message</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <span class="footer-brand">GLOBAL COR3 SOLUTIONS</span>
+      <nav class="footer-links">
+        <a href="#services">Services</a>
+        <a href="work.html">Work</a>
+        <a href="#contact">Contact</a>
+        <a href="privacy-policy.html">Privacy policy</a>
+      </nav>
+      <span class="footer-copy">© 2026 Global Cor3 Solutions</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
-
 </html>

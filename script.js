@@ -15,6 +15,7 @@ const ALLOWED_PATHS = new Set([
   '/index.html',
   '/work.html',
   '/privacy-policy.html',
+  '/404.html',
 ]);
 
 /** Exact external URLs (e.g. your social profiles — fill in when ready). */
@@ -40,6 +41,7 @@ const ALLOWED_EXTERNAL_DOMAINS = new Set([
   'www.privacy.gov.ph',
   'privacy.gov.ph',
   'formsubmit.co',
+  'wa.me',                  // WhatsApp click-to-chat (contact section)
 ]);
 
 /**
@@ -124,12 +126,23 @@ document.addEventListener('DOMContentLoaded', () => {
       const open = menu.classList.toggle('open');
       toggle.setAttribute('aria-expanded', String(open));
     });
+    const closeMenu = () => {
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    };
     // Close menu when a link is tapped
     menu.addEventListener('click', (e) => {
-      if (e.target.closest('a')) {
-        menu.classList.remove('open');
-        toggle.setAttribute('aria-expanded', 'false');
+      if (e.target.closest('a')) closeMenu();
+    });
+    // Close on Escape (returns focus to the toggle) and on outside tap
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && menu.classList.contains('open')) {
+        closeMenu();
+        toggle.focus();
       }
+    });
+    document.addEventListener('click', (e) => {
+      if (menu.classList.contains('open') && !e.target.closest('.site-nav')) closeMenu();
     });
   }
 
@@ -199,8 +212,9 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ── 3b. Mark the current nav item ────────────────────── */
   const here = window.location.pathname.split('/').pop() || 'index.html';
   document.querySelectorAll('.nav-links a[href]').forEach(a => {
-    const target = a.getAttribute('href').split('#')[0];
-    if (target && target === here) a.setAttribute('aria-current', 'page');
+    const href = a.getAttribute('href');
+    if (href.includes('#')) return;              // section links aren't "pages"
+    if (href === here) a.setAttribute('aria-current', 'page');
   });
 
   /* ── 3c. Fallback imagery for missing screenshots ─────── */
@@ -224,6 +238,14 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ── 4. Contact form ──────────────────────────────────── */
+  /* Every enquiry is emailed instantly to CONTACT_EMAIL via FormSubmit.
+     ONE-TIME SETUP: the very first submission makes FormSubmit send an
+     "Activate Form" email to that inbox — click it once, and every
+     enquiry after that arrives within seconds. Optional: after activating,
+     FormSubmit gives you a random alias; swap it into FORM_ENDPOINT so the
+     address isn't visible in this file. */
+  const CONTACT_EMAIL = 'Cor3Solutions@gmail.com';
+  const FORM_ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
   const form = document.getElementById('contactForm');
   const status = document.getElementById('formStatus');
   if (form) {
@@ -290,23 +312,56 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.textContent = 'Sending…';
       btn.disabled = true;
 
+      const fields = {
+        name: form.elements.name.value.trim(),
+        email: form.elements.email.value.trim(),
+        service: form.elements.service.value,
+        message: form.elements.message.value.trim(),
+      };
+
       try {
-        const data = new FormData(form);
-        data.append('_subject', 'New enquiry — Global Cor3 Solutions website');
+        const data = new FormData();
+        data.append('Name', fields.name);
+        data.append('Email', fields.email);
+        data.append('Service', fields.service);
+        data.append('Message', fields.message);
+        data.append('Page', window.location.href);
+        // FormSubmit controls — https://formsubmit.co/documentation
+        data.append('_subject', `🔔 New enquiry: ${fields.service} — ${fields.name}`);
+        data.append('_replyto', fields.email);       // hit Reply → goes straight to the lead
+        data.append('_template', 'table');            // clean, scannable alert email
         data.append('_captcha', 'false');
-        const res = await fetch('https://formsubmit.co/ajax/Cor3Solutions@gmail.com', {
+        data.append('_autoresponse',
+          `Thanks ${fields.name.split(' ')[0]} — we've received your message about ${fields.service} ` +
+          `and will reply within one business day. For anything urgent, WhatsApp us on +63 995 660 5675. ` +
+          `— Global Cor3 Solutions`);
+
+        const res = await fetch(FORM_ENDPOINT, {
           method: 'POST',
           headers: { Accept: 'application/json' },
           body: data,
         });
-        if (!res.ok) throw new Error('Network error');
+        const json = await res.json().catch(() => ({}));
+        // FormSubmit answers HTTP 200 even when it did NOT deliver (e.g. the
+        // inbox hasn't been activated yet), so check its own success flag.
+        const delivered = res.ok && String(json.success) === 'true';
+        if (!delivered) throw new Error(json.message || 'Delivery failed');
 
         form.reset();
         status.classList.add('ok');
         status.textContent = "Message sent — we'll reply within one business day.";
-      } catch {
+      } catch (err) {
+        console.warn('[Cor3] Contact form not delivered:', err && err.message);
         status.classList.add('err');
-        status.textContent = 'Something went wrong. Please email us directly at Cor3Solutions@gmail.com.';
+        const body = encodeURIComponent(
+          `Name: ${fields.name}\nEmail: ${fields.email}\nService: ${fields.service}\n\n${fields.message}`);
+        const subj = encodeURIComponent(`Enquiry: ${fields.service}`);
+        status.innerHTML = '';
+        status.append("We couldn't send that just now. ");
+        const a = document.createElement('a');
+        a.href = `mailto:${CONTACT_EMAIL}?subject=${subj}&body=${body}`;
+        a.textContent = 'Email it to us instead';
+        status.append(a, ' — your message is already filled in.');
       } finally {
         btn.textContent = origText;
         btn.disabled = false;

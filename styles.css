@@ -1,3 +1,4 @@
+/* Fonts are loaded via <link> tags in each page's <head> (faster than @import). */
 /* ════════════════════════════════════════════════════════════
    GLOBAL COR3 SOLUTIONS — styles.css
    Palette:
@@ -13,10 +14,6 @@
      Utility — IBM Plex Mono
 ════════════════════════════════════════════════════════════ */
 
-@import url('https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque/index.css');
-@import url('https://cdn.jsdelivr.net/npm/@fontsource-variable/public-sans/index.css');
-@import url('https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono/400.css');
-@import url('https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono/500.css');
 
 :root {
   --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', sans-serif;
@@ -1068,3 +1065,192 @@ p { text-wrap: pretty; }
 .team-figure.img-placeholder::after { content: none; }
 .team-figure.img-placeholder img { object-fit: cover; }
 .work-card:hover .browser-screen.img-placeholder img { filter: none; }
+
+/* ════════════════════════════════════════════════════════════
+   ENHANCEMENTS — Nov 2026
+════════════════════════════════════════════════════════════ */
+
+/* ── Brand mark: square pixel-O, legible at nav size ──────── */
+.brand img { height: 32px; width: 32px; }
+
+/* ── FAQ ──────────────────────────────────────────────────── */
+#faq { background: var(--white); border-block: 1px solid var(--mist); }
+.faq-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 56px;
+  align-items: start;
+}
+.faq-list { border-top: 1px solid var(--mist); }
+.faq-item { border-bottom: 1px solid var(--mist); }
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 2px;
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: '+';
+  flex-shrink: 0;
+  width: 28px; height: 28px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--mist);
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--cobalt);
+  transition: transform 0.2s, background 0.2s, border-color 0.2s;
+}
+.faq-item summary:hover { color: var(--cobalt); }
+.faq-item[open] summary::after {
+  content: '−';
+  background: var(--ice);
+  border-color: var(--cobalt);
+}
+.faq-item p {
+  padding: 0 48px 22px 2px;
+  font-size: 0.95rem;
+  max-width: 62ch;
+}
+
+/* ── Footer contact line ──────────────────────────────────── */
+.footer-contact {
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(222, 229, 242, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-size: 0.8rem;
+  color: #7C89A6;
+}
+.footer-contact a { color: #A9B4CC; }
+.footer-contact a:hover { color: var(--white); text-decoration: none; }
+
+/* ── 404 page ─────────────────────────────────────────────── */
+.notfound { padding: 120px 0 140px; }
+.notfound .code {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  color: var(--cobalt);
+  margin-bottom: 16px;
+}
+.notfound h1 { font-size: clamp(2rem, 4.5vw, 3rem); margin-bottom: 14px; max-width: 18ch; }
+.notfound p { max-width: 52ch; margin-bottom: 28px; }
+.notfound .hero-actions { margin-bottom: 0; }
+
+@media (max-width: 992px) {
+  .faq-grid { grid-template-columns: 1fr; gap: 32px; }
+}
+@media (max-width: 720px) {
+  .faq-item p { padding-right: 8px; }
+  .footer-contact { flex-direction: column; gap: 6px; }
+  .footer-contact span[aria-hidden] { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq-item summary::after { transition: none; }
+}
+
+/* ── Trusted-by: linked partners + NDA note ───────────────── */
+a.client-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--ink);
+  text-decoration: none;
+}
+a.client-name:hover { opacity: 1; color: var(--cobalt); text-decoration: none; }
+a.client-name .ext { width: 11px; height: 11px; opacity: 0.6; }
+.client-more {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cobalt);
+  border: 1px dashed var(--mist);
+  border-radius: 999px;
+  padding: 5px 12px;
+}
+.strip-note {
+  margin-top: 12px;
+  font-size: 0.8rem;
+  color: var(--slate);
+}
+
+/* ── Services: core vs back-office grouping ───────────────── */
+.service-group {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 8px 0 0;
+  padding-bottom: 14px;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.service-group::after { content: ''; flex: 1; height: 1px; background: var(--mist); }
+.service-group + .service-row { border-top: none; }
+.service-row + .service-group { margin-top: 48px; }
+.service-row:has(+ .service-group) { border-bottom: 1px solid var(--mist); }
+
+.service-core {
+  background: linear-gradient(90deg, var(--ice), rgba(238, 242, 250, 0));
+  border-radius: 12px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-bottom: 12px;
+  border-top: none !important;
+  box-shadow: inset 3px 0 0 var(--cobalt);
+}
+.service-core h3 { font-size: 1.5rem; }
+.core-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--white);
+  background: var(--cobalt);
+  border-radius: 4px;
+  padding: 3px 8px;
+  margin-bottom: 10px;
+}
+
+/* ── Contact: WhatsApp instant channel ────────────────────── */
+.btn-wa {
+  margin-top: 22px;
+  background: #1FA855;
+  color: var(--white);
+}
+.btn-wa:hover { background: #178A45; color: var(--white); transform: translateY(-1px); }
+.btn-wa svg { width: 18px; height: 18px; }
+.form-status a { color: inherit; font-weight: 600; text-decoration: underline; }
+
+@media (max-width: 720px) {
+  .service-core { padding-left: 14px; padding-right: 14px; }
+  .btn-wa { width: 100%; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) { .btn-wa { transition: none; } }
+
+/* Hero headline: one clause per line */
+.hero-title { max-width: 20ch; }
+.strip-note { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+#clients .client-strip { gap: 16px 32px; }
+@media (max-width: 720px) {
+  .service-row { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .service-row > div:last-of-type { grid-column: 1; padding-top: 16px; }
+  .service-index { padding-top: 0; }
+}

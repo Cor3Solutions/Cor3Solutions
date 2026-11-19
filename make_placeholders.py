@@ -4,7 +4,7 @@
 Each placeholder is a lightweight SVG that reads as a website preview —
 a wireframe page skeleton in the Global Cor3 palette, with the client
 name and domain. Drop a real screenshot in with the matching
-`assets/work-*.jpg` name and it takes over automatically.
+`work-*.jpg` name and point the card's <img src> at it.
 """
 import pathlib
 
@@ -124,8 +124,7 @@ SITES = [
     ("generic",        "Global Cor3 Solutions", "in production",     "#1E4FC2"),
 ]
 
-out = pathlib.Path("assets")
-out.mkdir(exist_ok=True)
+out = pathlib.Path(".")  # placeholders live next to index.html
 for slug, name, domain, accent in SITES:
     p = out / f"placeholder-{slug}.svg"
     p.write_text(placeholder(name, domain, accent), encoding="utf-8")

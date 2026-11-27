@@ -350,3 +350,55 @@
   .sc-screen img, .sc-glow, .pv-device { transition: none; }
   .sc.is-entering, .pv[open] { animation: none; }
 }
+
+/* ── Phone compaction ────────────────────────────────────── */
+@media (max-width: 720px) {
+  .wk-hero { padding: 40px 0 28px; }
+  .wk-hero h1 { margin-bottom: 12px; }
+  .wk-hero-sub { font-size: 0.98rem; }
+  .wk-stats { margin-top: 24px; }
+  .wk-stats > div { padding: 12px 14px; }
+  .wk-stats dd { font-size: 1.45rem; }
+  .wk-stats dt { font-size: 0.6rem; }
+
+  .wk-showcase { padding-top: 40px; }
+  .wk-filter-head { margin-bottom: 24px; gap: 14px; }
+
+  /* Compact project cards */
+  .sc-list { gap: 20px; }
+  .sc {
+    gap: 0;
+    background: var(--white);
+    border: 1px solid var(--mist);
+    border-radius: 14px;
+    overflow: hidden;
+  }
+  .sc-visual { perspective: none; }
+  .sc-glow, .sc-float, .sc-num, .sc-tags, .sc-bar { display: none; }
+  .sc-frame, .sc.is-flip .sc-frame {
+    transform: none; border: 0; border-radius: 0;
+    box-shadow: none; border-bottom: 1px solid var(--mist);
+  }
+  .sc-screen { aspect-ratio: 2 / 1; }
+  .sc-copy { padding: 14px 16px 16px; }
+  .sc-meta { margin-bottom: 4px; font-size: 0.64rem; }
+  .sc-copy h3 { font-size: 1.15rem; margin-bottom: 4px; }
+  .sc-copy p { font-size: 0.9rem; line-height: 1.5; margin-bottom: 12px; }
+  .sc-actions { gap: 8px; }
+  .sc-actions .btn { padding: 9px 12px; font-size: 0.84rem; }
+
+  /* Systems + videos: sideways swipe */
+  .wk-swipe {
+    display: flex !important;
+    gap: 14px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin: 20px -24px 0;
+    padding: 4px 24px 14px;
+    scrollbar-width: none;
+  }
+  .wk-swipe::-webkit-scrollbar { display: none; }
+  .wk-swipe > * { flex: 0 0 80%; scroll-snap-align: center; }
+  #systems, #content { padding-top: 0; padding-bottom: 44px; }
+  #systems .section-title, #content .section-title { font-size: 1.45rem; }
+}

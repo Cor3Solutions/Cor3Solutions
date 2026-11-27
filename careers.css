@@ -68,3 +68,18 @@
   .apply-card { padding: 22px 18px; }
 }
 @media (prefers-reduced-motion: reduce) { .role-card { transition: none; } .role-card:hover { transform: none; } }
+
+/* ── Phone compaction ────────────────────────────────────── */
+@media (max-width: 720px) {
+  .careers-hero { padding-top: 40px; }
+  .careers-hero .hero-actions { margin-top: 18px; }
+  .role-grid { grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 20px; }
+  .role-card { padding: 14px 14px 12px; border-radius: 12px; }
+  .role-card h3 { font-size: .95rem; margin-bottom: 4px; }
+  .role-card p { font-size: .8rem; line-height: 1.45; }
+  .role-apply { margin-top: 10px; font-size: .8rem; }
+  .apply-grid { gap: 20px; }
+  .apply-intro { position: static; }
+  .apply-checklist { margin: 14px 0; }
+  .apply-card { padding: 20px 16px; }
+}

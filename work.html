@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://connect.facebook.net; style-src 'self' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data: https://*.fbcdn.net https://*.facebook.com; frame-src https://www.facebook.com; connect-src 'self' https://formsubmit.co;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://connect.facebook.net; style-src 'self' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data: https://*.fbcdn.net https://*.facebook.com; frame-src https://www.facebook.com https://kidan72.vercel.app https://locv2.vercel.app https://mbk-sigma.vercel.app https://goducate.vercel.app https://www.jadesalvador.com https://jadesalvador.com; connect-src 'self' https://formsubmit.co;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono/400.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono/500.css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="work.css">
 </head>
 <body>
 
@@ -41,6 +42,7 @@
       <li><a href="index.html#services">Services</a></li>
       <li><a href="work.html">Work</a></li>
       <li><a href="index.html#process">Process</a></li>
+      <li><a href="careers.html">Careers</a></li>
       <li><a href="index.html#contact">Contact</a></li>
       <li><a href="index.html#contact" class="nav-cta">Book a discovery call</a></li>
     </ul>
@@ -50,117 +52,227 @@
 <main id="main">
 
 <!-- ══ PAGE HERO ══ -->
-<div class="page-hero">
+<header class="wk-hero">
+  <div class="wk-hero-grid" aria-hidden="true"></div>
   <div class="container">
-    <p class="eyebrow">Work</p>
-    <h1>Everything here is real, live, and in use.</h1>
-    <p>No mockups or concept pieces — these are websites in production, systems running daily operations, and content published on client channels.</p>
+    <p class="eyebrow">Our work</p>
+    <h1>Websites we've designed, built <span class="wk-hl">and shipped.</span></h1>
+    <p class="wk-hero-sub">Real sites, live and in use. Open any of them in a live preview below, and switch between desktop, tablet and phone to see how they respond.</p>
+    <dl class="wk-stats">
+      <div><dt>Websites shown</dt><dd>08</dd></div>
+      <div><dt>Internal systems</dt><dd>03</dd></div>
+      <div><dt>Industries</dt><dd>07</dd></div>
+      <div><dt>Confidential builds</dt><dd>+ more</dd></div>
+    </dl>
   </div>
-</div>
+</header>
 
-<!-- ══ WEBSITES ══ -->
-<section id="websites" class="pt-sm">
+<!-- ══ WEBSITES SHOWCASE ══ -->
+<section id="websites" class="wk-showcase">
   <div class="container">
-    <p class="eyebrow reveal">Websites</p>
-    <h2 class="section-title reveal">Built and launched.</h2>
-
-    <div class="work-grid mt-40">
-      <a href="https://locv2.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-        <div class="work-thumb">
-          <div class="work-browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">locv2.vercel.app</span></div>
-            <div class="browser-screen"><img src="work-lakeocali.jpg" alt="Screenshot of the Lake O' Cali resort website" loading="lazy" width="1200" height="648" data-fallback="placeholder-work-lakeocali.svg" /></div>
-          </div>
-        </div>
-        <div class="work-body">
-          <div class="work-meta"><span class="work-type">Hospitality</span><span class="work-live">● LIVE</span></div>
-          <h3>Lake O' Cali</h3>
-          <p>Resort website with custom booking engine, photo gallery, and mobile-first design.</p>
-          <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <div class="work-card reveal no-link">
-        <div class="work-thumb">
-          <div class="work-browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">batangas1pmfc.com</span></div>
-            <div class="browser-screen img-placeholder"><img src="placeholder-work-batangas.svg" alt="Screenshot of the 1st Batangas PMFC website" loading="lazy" width="1600" height="900" data-fallback="placeholder-generic.svg" /></div>
-          </div>
-        </div>
-        <div class="work-body">
-          <div class="work-meta"><span class="work-type">Government</span></div>
-          <h3>1st Batangas PMFC</h3>
-          <p>Official website for the 1st Batangas Provincial Mobile Force Company on a custom domain.</p>
-        </div>
+    <div class="wk-filter-head">
+      <div>
+        <p class="eyebrow reveal">Websites</p>
+        <h2 class="section-title reveal">Built and launched.</h2>
       </div>
-
-      <a href="https://mbk-sigma.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-        <div class="work-thumb">
-          <div class="work-browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">mbk-sigma.vercel.app</span></div>
-            <div class="browser-screen"><img src="work-mbk.jpg" alt="Screenshot of the My Brother's Keeper website" loading="lazy" width="1200" height="648" data-fallback="placeholder-work-mbk.svg" /></div>
-          </div>
-        </div>
-        <div class="work-body">
-          <div class="work-meta"><span class="work-type">Non-profit</span><span class="work-live">● LIVE</span></div>
-          <h3>My Brother's Keeper</h3>
-          <p>Community platform with volunteer programs, member portal, and donation features.</p>
-          <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <a href="https://goducate.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-        <div class="work-thumb">
-          <div class="work-browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">goducate.vercel.app</span></div>
-            <div class="browser-screen"><img src="work-goducate.jpg" alt="Screenshot of the Goducate website" loading="lazy" width="1200" height="648" data-fallback="placeholder-work-goducate.svg" /></div>
-          </div>
-        </div>
-        <div class="work-body">
-          <div class="work-meta"><span class="work-type">Non-profit · Singapore</span><span class="work-live">● LIVE</span></div>
-          <h3>Goducate</h3>
-          <p>Multi-page platform for a non-profit advancing education and outreach across Asia.</p>
-          <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <a href="https://www.jadesalvador.com/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-        <div class="work-thumb">
-          <div class="work-browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">jadesalvador.com</span></div>
-            <div class="browser-screen"><img src="work-jade.jpg" alt="Screenshot of the Jade Salvador website" loading="lazy" width="1200" height="648" data-fallback="placeholder-work-jade.svg" /></div>
-          </div>
-        </div>
-        <div class="work-body">
-          <div class="work-meta"><span class="work-type">Personal brand</span><span class="work-live">● LIVE</span></div>
-          <h3>Jade Salvador</h3>
-          <p>Personal brand website for a multi-hyphenate talent — portfolio, video, and enquiries.</p>
-          <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <div class="work-card reveal no-link">
-        <div class="work-thumb">
-          <div class="work-browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">e-commerce</span></div>
-            <div class="browser-screen img-placeholder"><img src="placeholder-work-pragmax.svg" alt="Screenshot of the Pragmax Tac storefront" loading="lazy" width="1600" height="900" data-fallback="placeholder-generic.svg" /></div>
-          </div>
-        </div>
-        <div class="work-body">
-          <div class="work-meta"><span class="work-type">E-commerce</span></div>
-          <h3>Pragmax Tac</h3>
-          <p>Storefront for a tactical gear brand — custom product UI, streamlined checkout, and an admin inventory panel.</p>
-        </div>
+      <div class="wk-filters reveal" role="group" aria-label="Filter projects by industry">
+        <button type="button" class="wk-chip is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="wk-chip" data-filter="hospitality" aria-pressed="false">Hospitality</button>
+        <button type="button" class="wk-chip" data-filter="nonprofit" aria-pressed="false">Non-profit</button>
+        <button type="button" class="wk-chip" data-filter="government" aria-pressed="false">Government</button>
+        <button type="button" class="wk-chip" data-filter="commerce" aria-pressed="false">E-commerce</button>
+        <button type="button" class="wk-chip" data-filter="brand" aria-pressed="false">Brands &amp; academies</button>
       </div>
     </div>
+
+    <div class="sc-list">
+
+      <article class="sc reveal" data-cat="commerce" data-accent="kidan">
+        <div class="sc-visual">
+          <div class="sc-glow" aria-hidden="true"></div>
+          <div class="sc-frame">
+            <div class="sc-bar"><i></i><i></i><i></i><span>kidan72.vercel.app</span></div>
+            <div class="sc-screen"><img src="work-kidan72.jpg" alt="Home page of the KIDAN 72 preparedness website" loading="lazy" width="1200" height="648" data-fallback="placeholder-generic.svg" /></div>
+          </div>
+          <div class="sc-float"><span class="sc-dot"></span>Serialised Go-Bag ordering</div>
+        </div>
+        <div class="sc-copy">
+          <span class="sc-num" aria-hidden="true">01</span>
+          <div class="sc-meta"><span>E-commerce · Preparedness</span><span class="sc-live">Live</span></div>
+          <h3>KIDAN 72</h3>
+          <p>A website for a Philippine typhoon and flood preparedness system: a serialised 72-hour Go-Bag with item-by-item contents, colour options, online ordering, training modules and a readiness check for families and communities.</p>
+          <ul class="sc-tags"><li>Product catalogue</li><li>Order system</li><li>Readiness check</li><li>Admin panel</li></ul>
+          <div class="sc-actions">
+            <button type="button" class="btn btn-solid" data-preview="https://kidan72.vercel.app/" data-title="KIDAN 72">Live preview
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/></svg>
+            </button>
+            <a href="https://kidan72.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-line">Visit site
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="sc reveal" data-cat="hospitality" data-accent="lake">
+        <div class="sc-visual">
+          <div class="sc-glow" aria-hidden="true"></div>
+          <div class="sc-frame">
+            <div class="sc-bar"><i></i><i></i><i></i><span>locv2.vercel.app</span></div>
+            <div class="sc-screen"><img src="work-lakeocali.jpg" alt="Home page of the Lake O' Cali resort website" loading="lazy" width="1200" height="648" data-fallback="placeholder-work-lakeocali.svg" /></div>
+          </div>
+          <div class="sc-float"><span class="sc-dot"></span>Custom booking engine</div>
+        </div>
+        <div class="sc-copy">
+          <span class="sc-num" aria-hidden="true">02</span>
+          <div class="sc-meta"><span>Hospitality</span><span class="sc-live">Live</span></div>
+          <h3>Lake O' Cali</h3>
+          <p>A lakeside resort website with a custom booking engine, photo gallery and a mobile-first layout, so guests can go from first look to booked stay on their phone.</p>
+          <ul class="sc-tags"><li>Booking engine</li><li>Gallery</li><li>Mobile-first</li></ul>
+          <div class="sc-actions">
+            <button type="button" class="btn btn-solid" data-preview="https://locv2.vercel.app/" data-title="Lake O' Cali">Live preview
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/></svg>
+            </button>
+            <a href="https://locv2.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-line">Visit site
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="sc reveal" data-cat="nonprofit" data-accent="mbk">
+        <div class="sc-visual">
+          <div class="sc-glow" aria-hidden="true"></div>
+          <div class="sc-frame">
+            <div class="sc-bar"><i></i><i></i><i></i><span>mbk-sigma.vercel.app</span></div>
+            <div class="sc-screen"><img src="work-mbk.jpg" alt="Home page of the My Brother's Keeper website" loading="lazy" width="1200" height="648" data-fallback="placeholder-work-mbk.svg" /></div>
+          </div>
+          <div class="sc-float"><span class="sc-dot"></span>Member portal</div>
+        </div>
+        <div class="sc-copy">
+          <span class="sc-num" aria-hidden="true">03</span>
+          <div class="sc-meta"><span>Non-profit</span><span class="sc-live">Live</span></div>
+          <h3>My Brother's Keeper</h3>
+          <p>A community platform with volunteer programs, a member portal and donation features, giving the organisation one place to recruit, organise and raise support.</p>
+          <ul class="sc-tags"><li>Member portal</li><li>Donations</li><li>Volunteer programs</li></ul>
+          <div class="sc-actions">
+            <button type="button" class="btn btn-solid" data-preview="https://mbk-sigma.vercel.app/" data-title="My Brother's Keeper">Live preview
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/></svg>
+            </button>
+            <a href="https://mbk-sigma.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-line">Visit site
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="sc reveal" data-cat="nonprofit" data-accent="goducate">
+        <div class="sc-visual">
+          <div class="sc-glow" aria-hidden="true"></div>
+          <div class="sc-frame">
+            <div class="sc-bar"><i></i><i></i><i></i><span>goducate.vercel.app</span></div>
+            <div class="sc-screen"><img src="work-goducate.jpg" alt="Home page of the Goducate website" loading="lazy" width="1200" height="648" data-fallback="placeholder-work-goducate.svg" /></div>
+          </div>
+          <div class="sc-float"><span class="sc-dot"></span>Singapore client</div>
+        </div>
+        <div class="sc-copy">
+          <span class="sc-num" aria-hidden="true">04</span>
+          <div class="sc-meta"><span>Non-profit · Singapore</span><span class="sc-live">Live</span></div>
+          <h3>Goducate</h3>
+          <p>A multi-page platform for a non-profit advancing education and outreach across Asia, built to tell its story clearly and grow with new programs.</p>
+          <ul class="sc-tags"><li>Multi-page</li><li>Content structure</li><li>Outreach</li></ul>
+          <div class="sc-actions">
+            <button type="button" class="btn btn-solid" data-preview="https://goducate.vercel.app/" data-title="Goducate">Live preview
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/></svg>
+            </button>
+            <a href="https://goducate.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-line">Visit site
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="sc reveal" data-cat="brand" data-accent="jade">
+        <div class="sc-visual">
+          <div class="sc-glow" aria-hidden="true"></div>
+          <div class="sc-frame">
+            <div class="sc-bar"><i></i><i></i><i></i><span>jadesalvador.com</span></div>
+            <div class="sc-screen"><img src="work-jade.jpg" alt="Home page of the Jade Salvador website" loading="lazy" width="1200" height="648" data-fallback="placeholder-work-jade.svg" /></div>
+          </div>
+          <div class="sc-float"><span class="sc-dot"></span>Custom domain</div>
+        </div>
+        <div class="sc-copy">
+          <span class="sc-num" aria-hidden="true">05</span>
+          <div class="sc-meta"><span>Personal brand</span><span class="sc-live">Live</span></div>
+          <h3>Jade Salvador</h3>
+          <p>A personal brand website for a multi-hyphenate talent, bringing portfolio, video and booking enquiries together under one polished home.</p>
+          <ul class="sc-tags"><li>Portfolio</li><li>Video</li><li>Enquiries</li></ul>
+          <div class="sc-actions">
+            <button type="button" class="btn btn-solid" data-preview="https://www.jadesalvador.com/" data-title="Jade Salvador">Live preview
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/></svg>
+            </button>
+            <a href="https://www.jadesalvador.com/" target="_blank" rel="noopener noreferrer" class="btn btn-line">Visit site
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="sc reveal" data-cat="brand" data-accent="muay">
+        <div class="sc-visual">
+          <div class="sc-glow" aria-hidden="true"></div>
+          <div class="sc-frame">
+            <div class="sc-bar"><i></i><i></i><i></i><span>muayboranacademy.com</span></div>
+            <div class="sc-screen is-placeholder"><img src="placeholder-work-muayboran.svg" alt="Preview of the Muay Boran Academy website" loading="lazy" width="1600" height="900" data-fallback="placeholder-generic.svg" /></div>
+          </div>
+          <div class="sc-float"><span class="sc-dot"></span>Martial arts academy</div>
+        </div>
+        <div class="sc-copy">
+          <span class="sc-num" aria-hidden="true">06</span>
+          <div class="sc-meta"><span>Martial arts · Training</span></div>
+          <h3>Muay Boran Academy</h3>
+          <p>A website for an academy teaching Muay Boran, the traditional Thai martial art: programs, classes and enquiries on its own custom domain.</p>
+          <ul class="sc-tags"><li>Custom domain</li><li>Programs</li><li>Enquiries</li></ul>
+        </div>
+      </article>
+
+      <article class="sc reveal" data-cat="government" data-accent="pmfc">
+        <div class="sc-visual">
+          <div class="sc-glow" aria-hidden="true"></div>
+          <div class="sc-frame">
+            <div class="sc-bar"><i></i><i></i><i></i><span>batangas1pmfc.com</span></div>
+            <div class="sc-screen is-placeholder"><img src="placeholder-work-batangas.svg" alt="Preview of the 1st Batangas PMFC website" loading="lazy" width="1600" height="900" data-fallback="placeholder-generic.svg" /></div>
+          </div>
+          <div class="sc-float"><span class="sc-dot"></span>Official unit website</div>
+        </div>
+        <div class="sc-copy">
+          <span class="sc-num" aria-hidden="true">07</span>
+          <div class="sc-meta"><span>Government</span></div>
+          <h3>1st Batangas PMFC</h3>
+          <p>The official website of the 1st Batangas Provincial Mobile Force Company, on its own custom domain, keeping the public informed with a clean, trustworthy presence.</p>
+          <ul class="sc-tags"><li>Custom domain</li><li>Public information</li><li>Responsive</li></ul>
+        </div>
+      </article>
+
+      <article class="sc reveal" data-cat="commerce" data-accent="pragmax">
+        <div class="sc-visual">
+          <div class="sc-glow" aria-hidden="true"></div>
+          <div class="sc-frame">
+            <div class="sc-bar"><i></i><i></i><i></i><span>e-commerce</span></div>
+            <div class="sc-screen is-placeholder"><img src="placeholder-work-pragmax.svg" alt="Preview of the Pragmax Tac storefront" loading="lazy" width="1600" height="900" data-fallback="placeholder-generic.svg" /></div>
+          </div>
+          <div class="sc-float"><span class="sc-dot"></span>Inventory admin panel</div>
+        </div>
+        <div class="sc-copy">
+          <span class="sc-num" aria-hidden="true">08</span>
+          <div class="sc-meta"><span>E-commerce</span></div>
+          <h3>Pragmax Tac</h3>
+          <p>A storefront for a tactical gear brand: custom product UI, a streamlined checkout, product recommendations and an admin panel for managing inventory.</p>
+          <ul class="sc-tags"><li>Storefront</li><li>Checkout</li><li>Admin panel</li></ul>
+        </div>
+      </article>
+
+    </div>
+    <p class="wk-empty" hidden>No projects in this category yet.</p>
   </div>
 </section>
 
@@ -266,6 +378,7 @@
         <a href="index.html#services">Services</a>
         <a href="work.html">Work</a>
         <a href="index.html#faq">FAQ</a>
+        <a href="careers.html">Careers</a>
         <a href="index.html#contact">Contact</a>
         <a href="privacy-policy.html">Privacy policy</a>
       </nav>
@@ -281,10 +394,34 @@
   </div>
 </footer>
 
+<!-- ══ LIVE PREVIEW ══ -->
+<dialog class="pv" id="previewDialog" aria-labelledby="pvTitle">
+  <div class="pv-top">
+    <div class="pv-title"><span class="pv-live">Live</span><strong id="pvTitle">Preview</strong><span class="pv-url" id="pvUrl"></span></div>
+    <div class="pv-devices" role="group" aria-label="Preview size">
+      <button type="button" data-device="desktop" class="is-active" aria-pressed="true" title="Desktop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span>Desktop</span></button>
+      <button type="button" data-device="tablet" aria-pressed="false" title="Tablet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M11 18h2"/></svg><span>Tablet</span></button>
+      <button type="button" data-device="mobile" aria-pressed="false" title="Phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><span>Phone</span></button>
+    </div>
+    <div class="pv-tools">
+      <a id="pvOpen" href="#" target="_blank" rel="noopener noreferrer" class="pv-open">Open in new tab <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      <button type="button" class="pv-close" aria-label="Close preview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="pv-stage">
+    <div class="pv-device" data-device="desktop">
+      <div class="pv-loader" aria-hidden="true"><span></span>Loading live site…</div>
+      <iframe id="pvFrame" title="Live website preview" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe>
+    </div>
+    <p class="pv-hint">Preview not showing? Some sites block embedding. Use <em>Open in new tab</em>.</p>
+  </div>
+</dialog>
+
 <!-- Facebook SDK for embedded videos -->
 <div id="fb-root"></div>
 <script src="fb-init.js"></script>
 <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v19.0"></script>
 <script src="script.js"></script>
+<script src="work.js"></script>
 </body>
 </html>

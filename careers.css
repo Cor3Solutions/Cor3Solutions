@@ -1,0 +1,70 @@
+/* Careers page — builds on styles.css */
+.careers-hero { padding-bottom: 28px; }
+.careers-hero .hero-actions { margin-top: 26px; }
+
+.role-grid {
+  list-style: none; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;
+}
+.role-card {
+  background: var(--white); border: 1px solid var(--mist); border-radius: 14px;
+  padding: 24px 24px 20px; display: flex; flex-direction: column;
+  transition: border-color .2s, transform .2s;
+}
+.role-card:hover { border-color: var(--cobalt); transform: translateY(-2px); }
+.role-card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+.role-card p { font-size: .92rem; flex: 1; }
+.role-apply {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 16px;
+  font-size: .85rem; font-weight: 600; color: var(--cobalt); text-decoration: none;
+}
+.role-apply svg { width: 14px; height: 14px; }
+.role-apply:hover { text-decoration: none; gap: 9px; }
+
+#hiring { background: var(--white); border-block: 1px solid var(--mist); }
+
+#apply { background: var(--ice); }
+.apply-grid { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); gap: 48px; align-items: start; }
+.apply-intro { position: sticky; top: 96px; }
+.apply-checklist { list-style: none; padding: 0; margin: 22px 0; }
+.apply-checklist li { position: relative; padding-left: 28px; margin-bottom: 10px; color: var(--ink); font-size: .95rem; }
+.apply-checklist li::before {
+  content: '✓'; position: absolute; left: 0; top: 1px; width: 19px; height: 19px; border-radius: 50%;
+  display: grid; place-items: center; font-size: .7rem; background: var(--cobalt); color: var(--white);
+}
+.muted-small { font-size: .8rem; color: var(--slate); font-weight: 400; }
+.apply-card { background: var(--white); border: 1px solid var(--mist); border-radius: 16px; padding: 32px; box-shadow: 0 10px 40px rgba(12,20,36,.06); }
+.form-row.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.check-line { display: flex; gap: 10px; align-items: flex-start; font-size: .88rem; color: var(--slate); margin: 4px 0 18px; cursor: pointer; }
+.check-line input { width: auto; margin-top: 4px; accent-color: var(--cobalt); }
+.check-line.has-error { color: #C0392B; }
+.skills-field { border: 0; padding: 0; margin: 0 0 16px; min-width: 0; }
+.skills-field legend { font-size: .8rem; font-weight: 600; color: var(--ink); margin-bottom: 10px; padding: 0; }
+.skill-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.skill-chip { position: relative; }
+.skill-chip input { position: absolute; opacity: 0; pointer-events: none; }
+.skill-chip span {
+  display: inline-block; padding: 6px 12px; font-size: .82rem; border: 1px solid var(--mist);
+  border-radius: 999px; cursor: pointer; background: var(--white); color: var(--ink); transition: background .15s, border-color .15s;
+}
+.skill-chip span:hover { border-color: var(--cobalt); }
+.skill-chip input:checked + span { background: var(--cobalt); border-color: var(--cobalt); color: var(--white); }
+.skill-chip input:focus-visible + span { outline: 2px solid var(--cobalt); outline-offset: 2px; }
+.form-field input[type=file] { padding: 10px; background: var(--paper); }
+.hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.btn-block { width: 100%; justify-content: center; margin-top: 4px; }
+.apply-unavailable { text-align: center; padding: 24px 8px; }
+.apply-unavailable h3 { margin-bottom: 10px; }
+.apply-unavailable[hidden], #applyForm[hidden] { display: none; }
+.form-status.ok { font-weight: 600; }
+
+@media (max-width: 992px) {
+  .role-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .apply-grid { grid-template-columns: 1fr; gap: 28px; }
+  .apply-intro { position: static; }
+}
+@media (max-width: 720px) {
+  .role-grid, .form-row.three { grid-template-columns: 1fr; }
+  .apply-card { padding: 22px 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .role-card { transition: none; } .role-card:hover { transform: none; } }

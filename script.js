@@ -15,6 +15,7 @@ const ALLOWED_PATHS = new Set([
   '/index.html',
   '/work.html',
   '/careers.html',
+  '/hire.html',
   '/privacy-policy.html',
   '/404.html',
 ]);

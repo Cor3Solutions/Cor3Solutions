@@ -42,9 +42,9 @@
       <li><a href="index.html#services">Services</a></li>
       <li><a href="work.html">Work</a></li>
       <li><a href="index.html#process">Process</a></li>
-      <li><a href="careers.html" aria-current="page">Careers</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
-      <li><a href="index.html#contact" class="nav-cta">Book a discovery call</a></li>
+      <li><a href="careers.html" aria-current="page">Join our team</a></li>
+      <li><a href="hire.html" class="nav-btn nav-hire">Hire a VA</a></li>
+      <li><a href="index.html#contact" class="nav-cta"><span class="cta-dot" aria-hidden="true"></span>Talk to us now</a></li>
     </ul>
   </div>
 </nav>
@@ -163,7 +163,8 @@
           <div class="form-field"><label for="ap-start">Earliest start date</label><input id="ap-start" name="start_date" type="date"></div>
           <div class="form-field"><label for="ap-mbps">Internet speed (Mbps)</label><input id="ap-mbps" name="internet_mbps" type="number" min="0" inputmode="numeric"></div>
         </div>
-        <label class="check-line"><input type="checkbox" name="has_home_setup" value="1"> <span>I have my own computer and a stable internet connection with a backup</span></label>
+        <label class="check-line"><input type="checkbox" name="has_home_setup" value="1"> <span>I have my own computer and a stable internet connection</span></label>
+        <label class="check-line"><input type="checkbox" name="has_backup_power" value="1"> <span>I have backup power and backup internet for brownouts (e.g. UPS, power bank, mobile data)</span></label>
 
         <fieldset class="form-field skills-field">
           <legend>Skills &amp; tools <span class="muted-small">(tick all that apply)</span></legend>
@@ -176,7 +177,10 @@
           <div class="form-field"><label for="ap-linkedin">LinkedIn URL</label><input id="ap-linkedin" name="linkedin_url" type="url" placeholder="https://"></div>
           <div class="form-field"><label for="ap-portfolio">Portfolio / sample work</label><input id="ap-portfolio" name="portfolio_url" type="url" placeholder="https://"></div>
         </div>
+        <div class="form-field"><label for="ap-video">Video introduction link <span class="muted-small">1–2 minutes on Loom, Google Drive or YouTube (optional)</span></label><input id="ap-video" name="video_url" type="url" placeholder="https://"></div>
         <div class="form-field"><label for="ap-note">Tell us about yourself</label><textarea id="ap-note" name="cover_note" maxlength="3000" placeholder="Clients you've supported, tools you know well, what you're looking for…"></textarea></div>
+
+        <div class="form-field"><label for="ap-heard">How did you hear about us?</label><select id="ap-heard" name="heard_from"><option value="">Select…</option></select></div>
 
         <div class="hp-field" aria-hidden="true"><label for="ap-website">Website</label><input id="ap-website" name="website" tabindex="-1" autocomplete="off"></div>
         <input type="hidden" name="source" value="website-careers">
@@ -201,7 +205,8 @@
         <a href="index.html#services">Services</a>
         <a href="work.html">Work</a>
         <a href="index.html#faq">FAQ</a>
-        <a href="careers.html">Careers</a>
+        <a href="hire.html">Hire a VA</a>
+        <a href="careers.html">Join our team</a>
         <a href="index.html#contact">Contact</a>
         <a href="privacy-policy.html">Privacy policy</a>
       </nav>

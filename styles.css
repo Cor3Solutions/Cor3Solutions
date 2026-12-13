@@ -1335,3 +1335,106 @@ a.client-name .ext { width: 11px; height: 11px; opacity: 0.6; }
   .contact-grid { gap: 24px; margin-top: 20px; }
   .contact-channel { margin-bottom: 14px; }
 }
+
+/* ════════════════════════════════════════════════════════════
+   NAV BUTTONS — "Hire a VA" + highlighted "Talk to us now"
+════════════════════════════════════════════════════════════ */
+:root {
+  --amber: #FFB020;
+  --amber-hot: #FF8A1F;
+}
+.nav-links .nav-btn {
+  margin-left: 6px;
+  border: 1.5px solid var(--cobalt);
+  color: var(--cobalt);
+  font-weight: 600;
+  padding: 7.5px 16px;
+}
+.nav-links .nav-btn:hover,
+.nav-links .nav-btn[aria-current="page"] { background: var(--cobalt); color: var(--white); }
+
+/* The eye-catcher */
+.nav-links .nav-cta,
+.btn-talk {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: linear-gradient(135deg, var(--amber) 0%, var(--amber-hot) 100%);
+  color: var(--ink);
+  font-weight: 700;
+  box-shadow: 0 0 0 0 rgba(255, 138, 31, 0.55), 0 6px 18px rgba(255, 138, 31, 0.35);
+  animation: talk-glow 2.4s ease-out infinite;
+}
+.nav-links .nav-cta { margin-left: 6px; padding: 9px 18px; }
+.nav-links .nav-cta:hover,
+.btn-talk:hover {
+  background: linear-gradient(135deg, #FFC24D 0%, #FF9A3C 100%);
+  color: var(--ink);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+.btn-talk svg { color: var(--ink); }
+
+/* Live "we're online" dot */
+.cta-dot {
+  position: relative;
+  width: 9px; height: 9px;
+  border-radius: 50%;
+  background: #12B76A;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.85);
+  flex-shrink: 0;
+}
+.cta-dot::after {
+  content: '';
+  position: absolute; inset: -4px;
+  border-radius: 50%;
+  border: 2px solid #12B76A;
+  opacity: 0;
+  animation: dot-ping 1.8s ease-out infinite;
+}
+@keyframes dot-ping {
+  0%   { transform: scale(0.6); opacity: 0.9; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+@keyframes talk-glow {
+  0%   { box-shadow: 0 0 0 0 rgba(255, 138, 31, 0.55), 0 6px 18px rgba(255, 138, 31, 0.35); }
+  70%  { box-shadow: 0 0 0 10px rgba(255, 138, 31, 0), 0 6px 18px rgba(255, 138, 31, 0.35); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 138, 31, 0), 0 6px 18px rgba(255, 138, 31, 0.35); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-links .nav-cta, .btn-talk { animation: none; }
+  .cta-dot::after { animation: none; }
+}
+/* Tighter nav on mid-size screens so everything fits on one line */
+@media (max-width: 1180px) and (min-width: 993px) {
+  .nav-links { gap: 2px; }
+  .nav-links a { padding: 8px 10px; font-size: 0.86rem; }
+  .nav-links .nav-btn { padding: 7px 12px; }
+  .nav-links .nav-cta { padding: 9px 14px; }
+}
+/* In the mobile menu, show the two buttons full-width */
+@media (max-width: 992px) {
+  .nav-links .nav-btn, .nav-links .nav-cta { margin: 6px 0 0; justify-content: center; }
+}
+/* Collapse the nav into the menu button on tablets too (it has more items now) */
+@media (max-width: 992px) {
+  .nav-toggle { display: block; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: var(--nav-h);
+    left: 0; right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    background: var(--paper);
+    border-bottom: 1px solid var(--mist);
+    padding: 12px 24px 20px;
+    gap: 2px;
+    box-shadow: 0 12px 24px rgba(12, 20, 36, 0.08);
+  }
+  .nav-links.open { display: flex; }
+}
+@media (max-width: 992px) {
+  .nav-links .nav-cta, .nav-links .nav-btn { display: flex; width: 100%; justify-content: center; }
+}

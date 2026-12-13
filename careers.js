@@ -51,6 +51,7 @@
       fill('ap-english', opt.englishLevels);
       fill('ap-avail', opt.availability);
       fill('ap-shift', opt.shifts);
+      (opt.heardFrom || []).forEach(v => document.getElementById('ap-heard').append(new Option(v, v)));
       document.getElementById('ap-maxmb').textContent = opt.maxCvMb;
       const box = document.getElementById('ap-skills');
       opt.skills.forEach(s => {

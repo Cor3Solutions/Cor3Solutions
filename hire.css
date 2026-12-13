@@ -1,0 +1,28 @@
+/* "Hire a VA" page — builds on styles.css + careers.css */
+.hire-points { display: flex; flex-wrap: wrap; gap: 8px 10px; margin-top: 22px; }
+.hire-points span {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 6px 12px; border-radius: 999px;
+  background: var(--white); border: 1px solid var(--mist);
+  font-size: .85rem; color: var(--ink);
+}
+.hire-points span::before { content: '✓'; color: var(--ok); font-weight: 700; }
+.hire-section { background: var(--ice); }
+.hire-steps { list-style: none; padding: 0; margin: 22px 0; counter-reset: s; }
+.hire-steps li { position: relative; padding: 0 0 18px 44px; counter-increment: s; }
+.hire-steps li::before {
+  content: counter(s); position: absolute; left: 0; top: -2px;
+  width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--cobalt); color: var(--white); font: 600 .85rem var(--font-mono);
+}
+.hire-steps b { display: block; color: var(--ink); }
+.hire-steps span { font-size: .92rem; }
+.form-group-title {
+  font: 500 .7rem var(--font-mono); letter-spacing: .14em; text-transform: uppercase;
+  color: var(--cobalt); margin: 6px 0 12px; padding-top: 6px;
+}
+.form-group-title:not(:first-child) { border-top: 1px solid var(--mist); padding-top: 20px; margin-top: 10px; }
+@media (max-width: 720px) {
+  .hire-points span { font-size: .78rem; padding: 5px 10px; }
+}

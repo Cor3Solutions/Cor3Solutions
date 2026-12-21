@@ -117,13 +117,33 @@
 .tools-chip:focus-visible { outline: 2px solid var(--c); outline-offset: 3px; }
 
 /* Phones & small tablets: simple wrapped list instead of rings */
-.tools-stage.is-list { height: auto; margin: 28px 0 0; display: flex; flex-direction: column; align-items: center; gap: 26px; }
+.tools-group-head { display: none; }
+.tools-stage.is-list { height: auto; margin: 24px 0 0; display: flex; flex-direction: column; align-items: center; gap: 22px; }
 .tools-stage.is-list .tools-lines { display: none; }
-.tools-stage.is-list .tools-hub { position: relative; left: auto; top: auto; margin: 26px 0 10px; width: 96px; height: 96px; border-radius: 26px; }
-.tools-stage.is-list .tools-hub img { width: 54px; height: 54px; }
-.tools-stage.is-list .tools-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-.tools-stage.is-list .tool-tile { position: static; animation: none; }
-.tools-stage.is-list .tool-name { font-size: 0.8rem; }
+.tools-stage.is-list .tools-hub { position: relative; left: auto; top: auto; transform: none; margin: 14px 0 0; width: 72px; height: 72px; border-radius: 20px; }
+.tools-stage.is-list .tools-hub img { width: 40px; height: 40px; }
+.tools-stage.is-list .tools-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; width: 100%; max-width: 460px; padding: 0; }
+.tools-stage.is-list .tools-group-head {
+  grid-column: 1 / -1; display: flex; align-items: center; gap: 9px;
+  margin: 14px 0 2px; padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  font: 600 0.78rem/1 var(--font-body); letter-spacing: 0.06em; text-transform: uppercase; color: #C9D3EA;
+}
+.tools-stage.is-list .tools-group-head:first-child,
+.tools-stage.is-list .tools-group-head[style*="order: 0"] { margin-top: 0; }
+.tools-stage.is-list .tools-group-head i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); box-shadow: 0 0 10px var(--c); }
+.tools-stage.is-list .tools-group-head b { margin-left: auto; font-weight: 500; color: #7E8AA8; letter-spacing: 0; }
+.tools-stage.is-list .tool-tile {
+  position: static; animation: none; translate: none; transform: none;
+  width: auto; min-width: 0; padding: 8px 10px; gap: 9px; border-radius: 12px; white-space: normal;
+  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.09); box-shadow: none;
+}
+.tools-stage.is-list .tool-tile:hover { transform: none; box-shadow: none; }
+.tools-stage.is-list .tool-badge { width: 26px; height: 26px; border-radius: 8px; font-size: 0.66rem; flex: none;
+  background: color-mix(in srgb, var(--c) 18%, transparent); color: var(--c); }
+.tools-stage.is-list .tool-logo { width: 26px; height: 26px; }
+.tools-stage.is-list .tool-name { font-size: 0.82rem; line-height: 1.2; color: #E8EDF8; white-space: normal; }
+.tools-stage.is-list ~ .tools-legend { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   .tool-tile, .tools-hub::before, .tools-hub::after { animation: none; }

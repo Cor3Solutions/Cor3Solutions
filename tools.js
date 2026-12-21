@@ -67,6 +67,22 @@
     return { el: li, name, cat };
   });
 
+  /* ── Group headings (shown only in the phone layout) ───── */
+  catKeys.forEach((k, ci) => {
+    const c = CATEGORIES[k];
+    const head = document.createElement('li');
+    head.className = 'tools-group-head';
+    head.setAttribute('aria-hidden', 'true');
+    head.style.setProperty('--c', c.color);
+    head.style.setProperty('order', String(ci * 100));
+    const dot = document.createElement('i');
+    const lab = document.createElement('span'); lab.textContent = c.label;
+    const num = document.createElement('b'); num.textContent = tiles.filter(t => t.cat === k).length;
+    head.append(dot, lab, num);
+    list.append(head);
+    tiles.filter(t => t.cat === k).forEach((t, i) => t.el.style.setProperty('order', String(ci * 100 + 1 + i)));
+  });
+
   /* ── Legend / filter chips ───────────────────────────────── */
   let active = null;
   const setActive = cat => {
@@ -105,7 +121,7 @@
     const compact = W < 820;
     stage.classList.toggle('is-list', compact);
     tiles.forEach(t => { t.el.style.left = ''; t.el.style.top = ''; });
-    if (compact) return;
+    if (compact) { if (active) setActive(null); return; }
 
     const H = stage.clientHeight;
     const cx = W / 2, cy = H / 2;

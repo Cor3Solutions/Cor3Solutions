@@ -35,6 +35,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-mono/500.css">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="tools.css">
+<link rel="stylesheet" href="refresh.css">
 </head>
 <body>
 
@@ -82,16 +83,16 @@
         </div>
         <div class="hero-proof reveal">
           <div class="proof-item">
-            <div class="proof-num">8</div>
-            <div class="proof-label">Client websites shipped</div>
+            <div class="proof-num" data-count="15" data-suffix="+">15+</div>
+            <div class="proof-label">Websites delivered</div>
           </div>
           <div class="proof-item">
-            <div class="proof-num">5</div>
+            <div class="proof-num" data-count="5">5</div>
             <div class="proof-label">Services, one contact</div>
           </div>
           <div class="proof-item">
-            <div class="proof-num">1 day</div>
-            <div class="proof-label">Reply time</div>
+            <div class="proof-num" data-count="3">3</div>
+            <div class="proof-label">Time zones covered: US, UK &amp; AU</div>
           </div>
         </div>
       </div>
@@ -162,14 +163,15 @@
     <div class="service-row service-core reveal">
       <span class="service-index">/01</span>
       <div class="service-main">
+        <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg></span>
         <h3>Web Development &amp; Engineering</h3>
-        <p>Fast, secure websites and web apps, from marketing sites to booking engines, storefronts and dashboards. We build, host and maintain them.</p>
+        <p>Fast, secure websites and web apps, from marketing sites to booking engines, member portals and dashboards. We build, host and maintain them.</p>
       </div>
       <div>
         <p class="includes-label">Includes</p>
         <ul class="service-includes">
           <li>Custom sites &amp; web apps (React, Next.js)</li>
-          <li>Booking, e-commerce &amp; member portals</li>
+          <li>Booking systems &amp; member portals</li>
           <li>APIs, integrations &amp; automation</li>
           <li>Hosting, security &amp; performance tuning</li>
           <li>SEO, analytics &amp; ongoing maintenance</li>
@@ -178,10 +180,12 @@
     </div>
 
     <p class="service-group reveal"><span>Supporting services</span></p>
+    <div class="service-cards">
 
     <div class="service-row reveal">
       <span class="service-index">/02</span>
       <div class="service-main">
+        <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></svg></span>
         <h3>Executive &amp; Virtual Assistants</h3>
         <p>English-fluent assistants for your inbox, calendar, CRM and customer support.</p>
       </div>
@@ -189,8 +193,8 @@
         <p class="includes-label">Includes</p>
         <ul class="service-includes">
           <li>Executive &amp; admin support</li>
-          <li>CRM management (GoHighLevel, HubSpot)</li>
-          <li>Email &amp; funnel platforms (Kajabi, Mailchimp)</li>
+          <li>CRM management (GoHighLevel)</li>
+          <li>Email &amp; funnel platforms (Kajabi)</li>
           <li>Customer support &amp; data entry</li>
         </ul>
       </div>
@@ -199,6 +203,7 @@
     <div class="service-row reveal">
       <span class="service-index">/03</span>
       <div class="service-main">
+        <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11v2a1 1 0 0 0 1 1h2l5 4V6L7 10H5a1 1 0 0 0-1 1zM16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg></span>
         <h3>Social Media Management</h3>
         <p>We plan, create and post your content, reply to comments and report monthly.</p>
       </div>
@@ -217,8 +222,9 @@
     <div class="service-row reveal">
       <span class="service-index">/04</span>
       <div class="service-main">
+        <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
         <h3>Bookkeeping</h3>
-        <p>Clean, up-to-date books and clear monthly reports, in QuickBooks, Xero or your system.</p>
+        <p>Clean, up-to-date books and clear monthly reports, in QuickBooks or your system.</p>
       </div>
       <div>
         <p class="includes-label">Includes</p>
@@ -227,7 +233,7 @@
           <li>Bank &amp; credit-card reconciliation</li>
           <li>Invoicing, payables &amp; receivables</li>
           <li>Monthly P&amp;L &amp; balance-sheet reports</li>
-          <li>Works in QuickBooks, Xero or your system</li>
+          <li>Works in QuickBooks or your system</li>
         </ul>
       </div>
     </div>
@@ -235,6 +241,7 @@
     <div class="service-row reveal">
       <span class="service-index">/05</span>
       <div class="service-main">
+        <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="0.8" fill="currentColor"/></svg></span>
         <h3>B2B Lead Generation &amp; Outreach</h3>
         <p>Researched prospect lists and personal outreach that book qualified calls.</p>
       </div>
@@ -247,6 +254,7 @@
           <li>Campaign reporting &amp; optimisation</li>
         </ul>
       </div>
+    </div>
     </div>
   </div>
 </section>
@@ -261,7 +269,7 @@
     </div>
     <div class="tools-stage" id="toolsStage">
       <svg class="tools-lines" id="toolsLines" aria-hidden="true"></svg>
-      <div class="tools-hub" aria-hidden="true"><img src="logo-mark.png" alt="" width="96" height="96"></div>
+      <div class="tools-hub" aria-hidden="true"><svg class="hub-mark" viewBox="-0.6 -0.6 11.2 11.2" aria-hidden="true"><rect x="3.09" y="0.09" width="0.82" height="0.82" rx="0.12" fill="#22588C" data-d="2.25" data-sx="3.9" data-sy="3.1"/><rect x="4.09" y="0.09" width="0.82" height="0.82" rx="0.12" fill="#1F5387" data-d="2.33" data-sx="-3.6" data-sy="-2.4"/><rect x="5.09" y="0.09" width="0.82" height="0.82" rx="0.12" fill="#1D4C80" data-d="0.02" data-sx="-3.8" data-sy="-1.6"/><rect x="6.09" y="0.09" width="0.82" height="0.82" rx="0.12" fill="#1D4475" data-d="0.12" data-sx="2.5" data-sy="-1.7"/><rect x="7.09" y="0.09" width="0.82" height="0.82" rx="0.12" fill="#1C3C6D" data-d="0.19" data-sx="1.6" data-sy="-3.9"/><rect x="2.09" y="1.09" width="0.82" height="0.82" rx="0.12" fill="#225285" data-d="2.12" data-sx="-2.9" data-sy="1.6"/><rect x="3.09" y="1.09" width="0.82" height="0.82" rx="0.12" fill="#225185" data-d="2.20" data-sx="-1.6" data-sy="-2.2"/><rect x="4.09" y="1.09" width="0.82" height="0.82" rx="0.12" fill="#204C81" data-d="2.31" data-sx="-2.9" data-sy="2.9"/><rect x="6.09" y="1.09" width="0.82" height="0.82" rx="0.12" fill="#1E406E" data-d="0.15" data-sx="-1.8" data-sy="-2.4"/><rect x="7.09" y="1.09" width="0.82" height="0.82" rx="0.12" fill="#1C3A6A" data-d="0.24" data-sx="-2.9" data-sy="-2.7"/><rect x="8.09" y="1.09" width="0.82" height="0.82" rx="0.12" fill="#1C2E5C" data-d="0.31" data-sx="3.4" data-sy="3.0"/><rect x="1.09" y="2.09" width="0.82" height="0.82" rx="0.12" fill="#275789" data-d="1.99" data-sx="2.4" data-sy="-3.5"/><rect x="2.09" y="2.09" width="0.82" height="0.82" rx="0.12" fill="#204E81" data-d="2.05" data-sx="-1.7" data-sy="2.8"/><rect x="8.09" y="2.09" width="0.82" height="0.82" rx="0.12" fill="#1E2E5B" data-d="0.39" data-sx="3.3" data-sy="3.0"/><rect x="1.09" y="3.09" width="0.82" height="0.82" rx="0.12" fill="#234F7F" data-d="1.90" data-sx="-1.8" data-sy="1.9"/><rect x="7.09" y="3.09" width="0.82" height="0.82" rx="0.12" fill="#1D2956" data-d="0.43" data-sx="1.9" data-sy="2.6"/><rect x="0.09" y="4.09" width="0.82" height="0.82" rx="0.12" fill="#244F7F" data-d="1.80" data-sx="-3.4" data-sy="2.4"/><rect x="2.09" y="4.09" width="0.82" height="0.82" rx="0.12" fill="#204371" data-d="1.81" data-sx="3.0" data-sy="1.7"/><rect x="6.09" y="4.09" width="0.82" height="0.82" rx="0.12" fill="#1F2C5C" data-d="0.58" data-sx="-3.9" data-sy="3.2"/><rect x="8.09" y="4.09" width="0.82" height="0.82" rx="0.12" fill="#202652" data-d="0.59" data-sx="-1.7" data-sy="3.1"/><rect x="1.09" y="5.09" width="0.82" height="0.82" rx="0.12" fill="#204371" data-d="1.71" data-sx="2.2" data-sy="3.7"/><rect x="3.09" y="5.09" width="0.82" height="0.82" rx="0.12" fill="#233D6A" data-d="1.61" data-sx="1.6" data-sy="2.4"/><rect x="7.09" y="5.09" width="0.82" height="0.82" rx="0.12" fill="#1E2654" data-d="0.75" data-sx="-2.7" data-sy="-3.4"/><rect x="9.09" y="5.09" width="0.82" height="0.82" rx="0.12" fill="#202652" data-d="0.68" data-sx="-3.3" data-sy="2.5"/><rect x="1.09" y="6.09" width="0.82" height="0.82" rx="0.12" fill="#1F3D69" data-d="1.62" data-sx="1.7" data-sy="2.5"/><rect x="2.09" y="6.09" width="0.82" height="0.82" rx="0.12" fill="#1D3665" data-d="1.56" data-sx="3.7" data-sy="3.7"/><rect x="8.09" y="6.09" width="0.82" height="0.82" rx="0.12" fill="#222453" data-d="0.81" data-sx="3.3" data-sy="3.2"/><rect x="9.09" y="6.09" width="0.82" height="0.82" rx="0.12" fill="#212551" data-d="0.76" data-sx="3.9" data-sy="-1.7"/><rect x="2.09" y="7.09" width="0.82" height="0.82" rx="0.12" fill="#1E2E5E" data-d="1.49" data-sx="-2.1" data-sy="-1.5"/><rect x="3.09" y="7.09" width="0.82" height="0.82" rx="0.12" fill="#212E5B" data-d="1.40" data-sx="-2.2" data-sy="-1.9"/><rect x="5.09" y="7.09" width="0.82" height="0.82" rx="0.12" fill="#232757" data-d="1.17" data-sx="3.0" data-sy="3.9"/><rect x="7.09" y="7.09" width="0.82" height="0.82" rx="0.12" fill="#212453" data-d="0.95" data-sx="-2.6" data-sy="2.5"/><rect x="8.09" y="7.09" width="0.82" height="0.82" rx="0.12" fill="#24234F" data-d="0.88" data-sx="1.8" data-sy="1.7"/><rect x="3.09" y="8.09" width="0.82" height="0.82" rx="0.12" fill="#202C5B" data-d="1.36" data-sx="-4.0" data-sy="1.9"/><rect x="4.09" y="8.09" width="0.82" height="0.82" rx="0.12" fill="#232A5A" data-d="1.27" data-sx="3.0" data-sy="-1.5"/><rect x="6.09" y="8.09" width="0.82" height="0.82" rx="0.12" fill="#242652" data-d="1.08" data-sx="-2.8" data-sy="3.0"/><rect x="7.09" y="8.09" width="0.82" height="0.82" rx="0.12" fill="#242451" data-d="1.00" data-sx="-3.7" data-sy="1.9"/><rect x="5.09" y="9.09" width="0.82" height="0.82" rx="0.12" fill="#252351" data-d="1.18" data-sx="3.9" data-sy="2.7"/></svg></div>
       <ul class="tools-list" id="toolsList" aria-label="Tools we work with"></ul>
     </div>
     <div class="tools-legend" id="toolsLegend" role="group" aria-label="Filter tools by category"></div>
@@ -281,76 +289,103 @@
       </a>
     </div>
 
-    <div class="work-grid">
-      <a href="https://www.jadesalvador.com/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-        <div class="work-thumb">
-          <div class="work-browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">jadesalvador.com</span></div>
-            <div class="browser-screen"><img src="work-jade.jpg" alt="Home page of the Jade Salvador personal brand website" loading="lazy" width="1200" height="648" data-fallback="placeholder-work-jade.svg" /></div>
+    <div class="sx reveal" data-showcase>
+      <div class="sx-list" role="tablist" aria-label="Websites we built">
+        <button type="button" class="sx-tab is-active" role="tab" id="sx-tab-jade" aria-controls="sx-panel-jade" aria-selected="true" tabindex="0" data-site="jade">
+          <span class="sx-num">01</span>
+          <span class="sx-name"><b>Jade Salvador</b><small>Personal brand</small></span>
+          <span class="sx-progress" aria-hidden="true"><i></i></span>
+        </button>
+        <button type="button" class="sx-tab" role="tab" id="sx-tab-kidan" aria-controls="sx-panel-kidan" aria-selected="false" tabindex="-1" data-site="kidan">
+          <span class="sx-num">02</span>
+          <span class="sx-name"><b>KIDAN 72</b><small>Preparedness brand</small></span>
+          <span class="sx-progress" aria-hidden="true"><i></i></span>
+        </button>
+        <button type="button" class="sx-tab" role="tab" id="sx-tab-muay" aria-controls="sx-panel-muay" aria-selected="false" tabindex="-1" data-site="muay">
+          <span class="sx-num">03</span>
+          <span class="sx-name"><b>Oriental Muayboran Academy</b><small>Martial arts academy</small></span>
+          <span class="sx-progress" aria-hidden="true"><i></i></span>
+        </button>
+        <button type="button" class="sx-tab" role="tab" id="sx-tab-mbk" aria-controls="sx-panel-mbk" aria-selected="false" tabindex="-1" data-site="mbk">
+          <span class="sx-num">04</span>
+          <span class="sx-name"><b>My Brother's Keeper</b><small>Non-profit</small></span>
+          <span class="sx-progress" aria-hidden="true"><i></i></span>
+        </button>
+        <a class="sx-more" href="work.html">See all projects
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="sx-stage">
+        <article class="sx-panel is-active" role="tabpanel" id="sx-panel-jade" aria-labelledby="sx-tab-jade" data-site="jade">
+          <div class="sx-devices">
+            <div class="sx-laptop">
+              <div class="sx-chrome"><i></i><i></i><i></i><span>jadesalvador.com</span></div>
+              <div class="sx-screen"><img src="showcase/jade-desktop.jpg" alt="Desktop view of the Jade Salvador website" width="926" height="1500" loading="lazy" decoding="async"></div>
+            </div>
+            <div class="sx-phone">
+              <div class="sx-screen"><img src="showcase/jade-mobile.jpg" alt="Phone view of the Jade Salvador website" width="360" height="1480" loading="lazy" decoding="async"></div>
+            </div>
           </div>
-        </div>
-        <div class="work-body">
-          <div class="work-meta"><span class="work-type">Personal brand</span><span class="work-live">● LIVE</span></div>
-          <h3>Jade Salvador</h3>
-          <p>Personal brand site with portfolio and enquiries.</p>
-          <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <a href="https://kidan72.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-        <div class="work-thumb">
-          <div class="work-browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">kidan72.vercel.app</span></div>
-            <div class="browser-screen"><img src="work-kidan72.jpg" alt="Home page of the KIDAN 72 preparedness website" loading="lazy" width="1200" height="648" data-fallback="placeholder-generic.svg" /></div>
+          <div class="sx-info">
+            <p class="sx-meta"><span>Personal brand</span><span class="sx-live">Live</span></p>
+            <h3>Jade Salvador</h3>
+            <p>Editorial portfolio for a model, host and executive VA, with a showreel, highlights and a booking form.</p>
+            <a class="sx-visit" href="https://www.jadesalvador.com/" target="_blank" rel="noopener noreferrer">Visit jadesalvador.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
           </div>
-        </div>
-        <div class="work-body">
-          <div class="work-meta"><span class="work-type">Preparedness brand</span><span class="work-live">● LIVE</span></div>
-          <h3>KIDAN 72</h3>
-          <p>Go-Bag brand with online ordering and a readiness check.</p>
-          <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <a href="https://muayboranacademyph.com/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-        <div class="work-thumb">
-          <div class="work-browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">muayboranacademyph.com</span></div>
-            <div class="browser-screen"><img src="work-muayboran.jpg" alt="Home page of the Oriental Muayboran Academy website" loading="lazy" width="1200" height="648" data-fallback="placeholder-generic.svg" /></div>
+        </article>
+        <article class="sx-panel" role="tabpanel" id="sx-panel-kidan" aria-labelledby="sx-tab-kidan" data-site="kidan" hidden>
+          <div class="sx-devices">
+            <div class="sx-laptop">
+              <div class="sx-chrome"><i></i><i></i><i></i><span>kidan72.vercel.app</span></div>
+              <div class="sx-screen"><img src="showcase/kidan-desktop.jpg" alt="Desktop view of the KIDAN 72 website" width="926" height="1500" loading="lazy" decoding="async"></div>
+            </div>
+            <div class="sx-phone">
+              <div class="sx-screen"><img src="showcase/kidan-mobile.jpg" alt="Phone view of the KIDAN 72 website" width="360" height="1480" loading="lazy" decoding="async"></div>
+            </div>
           </div>
-        </div>
-        <div class="work-body">
-          <div class="work-meta"><span class="work-type">Academy</span><span class="work-live">● LIVE</span></div>
-          <h3>Oriental Muayboran Academy</h3>
-          <p>Martial arts academy with programs, events and membership.</p>
-          <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </span>
-        </div>
-      </a>
-
-      <a href="https://goducate.vercel.app/" target="_blank" rel="noopener noreferrer" class="work-card reveal">
-        <div class="work-thumb">
-          <div class="work-browser">
-            <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">goducate.vercel.app</span></div>
-            <div class="browser-screen"><img src="work-goducate.jpg" alt="Home page of the Goducate non-profit website" loading="lazy" width="1200" height="648" data-fallback="placeholder-work-goducate.svg" /></div>
+          <div class="sx-info">
+            <p class="sx-meta"><span>Preparedness brand</span><span class="sx-live">Live</span></p>
+            <h3>KIDAN 72</h3>
+            <p>Typhoon and flood Go-Bag brand with a full kit system, online ordering and a readiness check.</p>
+            <a class="sx-visit" href="https://kidan72.vercel.app/" target="_blank" rel="noopener noreferrer">Visit kidan72.vercel.app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
           </div>
-        </div>
-        <div class="work-body">
-          <div class="work-meta"><span class="work-type">Non-profit</span><span class="work-live">● LIVE</span></div>
-          <h3>Goducate</h3>
-          <p>Platform for a Singapore education non-profit.</p>
-          <span class="work-visit">Visit site
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </span>
-        </div>
-      </a>
+        </article>
+        <article class="sx-panel" role="tabpanel" id="sx-panel-muay" aria-labelledby="sx-tab-muay" data-site="muay" hidden>
+          <div class="sx-devices">
+            <div class="sx-laptop">
+              <div class="sx-chrome"><i></i><i></i><i></i><span>muayboranacademyph.com</span></div>
+              <div class="sx-screen"><img src="showcase/muay-desktop.jpg" alt="Desktop view of the Oriental Muayboran Academy website" width="926" height="1500" loading="lazy" decoding="async"></div>
+            </div>
+            <div class="sx-phone">
+              <div class="sx-screen"><img src="showcase/muay-mobile.jpg" alt="Phone view of the Oriental Muayboran Academy website" width="360" height="1480" loading="lazy" decoding="async"></div>
+            </div>
+          </div>
+          <div class="sx-info">
+            <p class="sx-meta"><span>Martial arts academy</span><span class="sx-live">Live</span></p>
+            <h3>Oriental Muayboran Academy</h3>
+            <p>Black-and-gold site for a traditional Thai martial arts academy: programs, affiliates, events and membership.</p>
+            <a class="sx-visit" href="https://muayboranacademyph.com/" target="_blank" rel="noopener noreferrer">Visit muayboranacademyph.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        </article>
+        <article class="sx-panel" role="tabpanel" id="sx-panel-mbk" aria-labelledby="sx-tab-mbk" data-site="mbk" hidden>
+          <div class="sx-devices">
+            <div class="sx-laptop">
+              <div class="sx-chrome"><i></i><i></i><i></i><span>mbk-sigma.vercel.app</span></div>
+              <div class="sx-screen"><img src="showcase/mbk-desktop.jpg" alt="Desktop view of the My Brother's Keeper website" width="926" height="1500" loading="lazy" decoding="async"></div>
+            </div>
+            <div class="sx-phone">
+              <div class="sx-screen"><img src="showcase/mbk-mobile.jpg" alt="Phone view of the My Brother's Keeper website" width="360" height="1480" loading="lazy" decoding="async"></div>
+            </div>
+          </div>
+          <div class="sx-info">
+            <p class="sx-meta"><span>Non-profit</span><span class="sx-live">Live</span></p>
+            <h3>My Brother's Keeper</h3>
+            <p>Leadership and values-formation movement working with the Philippine National Police: programs, regions, lessons and volunteer sign-up.</p>
+            <a class="sx-visit" href="https://mbk-sigma.vercel.app/" target="_blank" rel="noopener noreferrer">Visit mbk-sigma.vercel.app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        </article>
+      </div>
     </div>
-    <p class="swipe-hint" aria-hidden="true">Swipe</p>
   </div>
 </section>
 
@@ -584,5 +619,6 @@
 
 <script src="script.js"></script>
 <script src="tools.js"></script>
+<script src="refresh.js"></script>
 </body>
 </html>

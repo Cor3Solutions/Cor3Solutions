@@ -157,3 +157,28 @@
 
 /* Official logos dropped into /logos replace the letter badge */
 .tool-logo { width: 30px; height: 30px; object-fit: contain; flex: none; }
+
+/* Hub: the COR3 pixel mark, built square by square and animated */
+.tools-hub {
+  width: 168px; height: 168px; margin: -84px 0 0 -84px;
+  border-radius: 40px;
+  background: radial-gradient(circle at 50% 40%, #FFFFFF, #EEF2FB);
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.7) inset, 0 20px 60px rgba(30, 79, 194, 0.45), 0 0 110px rgba(76, 120, 255, 0.40);
+}
+.hub-mark { width: 74%; height: 74%; overflow: visible; }
+.hub-mark rect { transform-box: fill-box; transform-origin: center; }
+.tools-hub.is-on .hub-mark rect {
+  animation:
+    pxIn 0.9s cubic-bezier(.2,.9,.25,1.15) var(--in, 0s) both,
+    pxWave 2.4s ease-in-out calc(1.4s + var(--d, 0s)) infinite;
+}
+@keyframes pxIn {
+  from { opacity: 0; transform: translate(var(--sx, 0), var(--sy, 0)) scale(0.2) rotate(90deg); }
+}
+@keyframes pxWave {
+  0%, 55%, 100% { transform: scale(1); }
+  22% { transform: scale(0.62); fill: #22D3EE; }
+  34% { transform: scale(1.12); fill: #7C5CF5; }
+}
+.tools-stage.is-list .tools-hub { width: 112px; height: 112px; border-radius: 28px; }
+.no-motion .tools-hub .hub-mark rect { animation: none !important; }

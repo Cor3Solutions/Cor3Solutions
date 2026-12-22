@@ -210,4 +210,21 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout); else layout();
   layout();
   if (reduceMotion) stage.classList.add('no-motion');
+
+  // Hub: pixel mark assembles when the section comes into view, then shimmers
+  const hub = stage.querySelector('.tools-hub');
+  if (hub) {
+    hub.querySelectorAll('rect').forEach((r, i) => {
+      r.style.setProperty('--d', r.dataset.d + 's');
+      r.style.setProperty('--sx', r.dataset.sx + 'px');
+      r.style.setProperty('--sy', r.dataset.sy + 'px');
+      r.style.setProperty('--in', (i * 0.025).toFixed(3) + 's');
+    });
+    if (!reduceMotion && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver((en) => {
+        if (en[0].isIntersecting) { hub.classList.add('is-on'); io.disconnect(); }
+      }, { threshold: 0.4 });
+      io.observe(hub);
+    }
+  }
 })();
